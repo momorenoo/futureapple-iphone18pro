@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="YNfixqJEaBdD55C0LyBmFzYCwAdXDb_JDDev8gFxQik" />
-    <title><?= esc($meta['title']) ?></title>
-    <meta name="description" content="<?= esc($meta['description']) ?>">
+    <meta name="google-site-verification" content="xWbHcmDQfr3I5Bq_L8YDsGLdbxPFZX8amULfhFlukXU" />    <meta name="description" content="<?= esc($meta['description']) ?>">
     <meta name="author" content="<?= esc($meta['author']) ?>">
     <link rel="canonical" href="<?= esc($meta['canonical']) ?>">
 
