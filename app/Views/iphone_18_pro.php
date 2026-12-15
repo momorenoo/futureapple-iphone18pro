@@ -243,7 +243,7 @@
             <div class="text-center max-w-4xl mx-auto space-y-4 z-20">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300 mb-2 backdrop-blur-md">
                     <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
-                    <span>Introducing Next-Era Spatial Quantum Phone</span>
+                    <span>Introducing iPhone 18 Pro &amp; Pro Max</span>
                 </div>
 
                 <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-gradient-apple leading-[1.08]">
@@ -295,8 +295,8 @@
                             </svg>
                         </div>
                         <div>
-                            <div class="text-[10px] uppercase font-bold tracking-wider text-cyan-400">Quantum Battery</div>
-                            <div class="text-xs font-semibold text-white">NeverCharge™ 100%</div>
+                            <div class="text-[10px] uppercase font-bold tracking-wider text-cyan-400">A20 Pro Silicon</div>
+                            <div class="text-xs font-semibold text-white">Dual 16-Core Neural</div>
                         </div>
                     </div>
                 </div>
@@ -310,72 +310,23 @@
                             </svg>
                         </div>
                         <div>
-                            <div class="text-[10px] uppercase font-bold tracking-wider text-purple-400">Volumetric HUD</div>
-                            <div class="text-xs font-semibold text-white">3D Hologram Active</div>
+                            <div class="text-[10px] uppercase font-bold tracking-wider text-purple-400">Pro Fusion</div>
+                            <div class="text-xs font-semibold text-white">Variable Aperture ƒ/1.48</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- 3D Smartphone Frame -->
-                <div id="phone-chassis" class="phone-body relative w-[290px] sm:w-[330px] md:w-[360px] h-[580px] sm:h-[660px] md:h-[710px] rounded-[52px] p-[10px] transition-all duration-500 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9),0_0_50px_rgba(59,130,246,0.3)] bg-gradient-to-b from-[#40434c] via-[#1a1b22] to-[#0d0e13] border-4 border-[#333642]">
+                <!-- 3D Smartphone Back Image -->
+                <div id="phone-chassis" class="phone-body relative w-[290px] sm:w-[330px] md:w-[360px] h-[580px] sm:h-[660px] md:h-[710px] rounded-[52px] p-[10px] transition-all duration-500 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9),0_0_50px_rgba(190,24,93,0.35)] bg-gradient-to-b from-[#40434c] via-[#1a1b22] to-[#0d0e13] border-4 border-[#6b1d35]">
                     
                     <!-- Outer Titanium Bevel Reflection -->
                     <div class="absolute inset-0 rounded-[48px] pointer-events-none ring-1 ring-white/20"></div>
 
-                    <!-- Side Buttons (Simulated) -->
-                    <div class="absolute -left-[14px] top-28 w-[4px] h-10 bg-[#353842] rounded-l-md border-l border-white/20"></div>
-                    <div class="absolute -left-[14px] top-44 w-[4px] h-14 bg-[#353842] rounded-l-md border-l border-white/20"></div>
-                    <div class="absolute -left-[14px] top-60 w-[4px] h-14 bg-[#353842] rounded-l-md border-l border-white/20"></div>
-                    <div class="absolute -right-[14px] top-36 w-[4px] h-20 bg-[#353842] rounded-r-md border-r border-white/20"></div>
-
-                    <!-- Inner Bezel -->
-                    <div class="relative w-full h-full rounded-[44px] bg-black overflow-hidden flex flex-col justify-between p-5 border border-white/10">
-                        
-                        <!-- Screen Ambient Gradient & Particle Background -->
-                        <div class="absolute inset-0 bg-gradient-to-b from-blue-950/40 via-dark-950 to-purple-950/30 pointer-events-none"></div>
-                        <div class="absolute inset-0 holo-emitter-grid opacity-20 pointer-events-none"></div>
-
-                        <!-- Top Dynamic Island 2.0 / Holographic Projector -->
-                        <div class="relative z-20 flex flex-col items-center">
-                            <div class="w-28 h-6 bg-black/90 rounded-full border border-white/15 px-3 flex items-center justify-between shadow-inner">
-                                <div class="w-2.5 h-2.5 rounded-full bg-[#182030] ring-1 ring-blue-500/40 flex items-center justify-center">
-                                    <div class="w-1 h-1 rounded-full bg-cyan-400 animate-ping"></div>
-                                </div>
-                                <div class="text-[9px] font-mono text-cyan-400 tracking-wider">HOLO 3.0</div>
-                                <div class="w-2 h-2 rounded-full bg-purple-900/60 ring-1 ring-purple-400/40"></div>
-                            </div>
-                        </div>
-
-                        <!-- Center Futuristic Screen Visual: Holographic Globe & Telemetry -->
-                        <div class="relative z-10 flex flex-col items-center justify-center my-auto text-center space-y-4">
-                            <!-- Floating Spatial Projection Sphere -->
-                            <div class="relative w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center">
-                                <div class="absolute inset-0 rounded-full border border-cyan-400/30 animate-radar"></div>
-                                <div class="absolute inset-3 rounded-full border border-dashed border-purple-400/40 animate-spin" style="animation-duration: 25s;"></div>
-                                <div class="absolute inset-8 rounded-full bg-gradient-to-tr from-blue-600/30 to-purple-600/30 backdrop-blur-md flex items-center justify-center border border-white/20 shadow-lg shadow-cyan-500/20">
-                                    <svg class="w-12 h-12 text-cyan-300 animate-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                                        <circle cx="12" cy="12" r="10" stroke-width="1.5"/>
-                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke-width="1.5"/>
-                                        <path d="M2 12h20" stroke-width="1.5"/>
-                                    </svg>
-                                </div>
-                                <div class="absolute -bottom-2 px-3 py-0.5 rounded-full bg-black/80 border border-cyan-400/40 text-[9px] font-mono text-cyan-300">
-                                    SPATIAL FIELD READY
-                                </div>
-                            </div>
-
-                            <div class="space-y-1">
-                                <p class="text-xs font-mono text-slate-400 uppercase tracking-widest">Apple Spatial OS 20</p>
-                                <p class="text-lg font-bold text-white tracking-tight">Gesture Air Touch</p>
-                                <p class="text-[11px] text-slate-400 max-w-[210px]">Zero glass contact required. Spatial laser tracking 1,000 pts/sec.</p>
-                            </div>
-                        </div>
-
-                        <!-- Bottom Home Bar Indicator -->
-                        <div class="relative z-20 flex flex-col items-center pt-2">
-                            <div class="w-32 h-1 bg-white/40 rounded-full"></div>
-                        </div>
-
+                    <!-- Inner Back Image Container -->
+                    <div id="phone-back-glass" class="relative w-full h-full rounded-[44px] overflow-hidden flex items-center justify-center bg-black border border-white/15 transition-all duration-500">
+                        <img id="phone-back-img" src="<?= base_url('images/Apple-iPhone-18-Pro-Max-1.webp') ?>" alt="iPhone 18 Pro Back" class="w-full h-full object-cover transition-all duration-500">
+                        <!-- Dynamic Color Tint Overlay -->
+                        <div id="phone-color-overlay" class="absolute inset-0 pointer-events-none transition-all duration-500 mix-blend-color opacity-35" style="background-color: #4a1525;"></div>
                     </div>
                 </div>
 
@@ -412,7 +363,7 @@
                     Beyond Silicon. Beyond Glass.
                 </h3>
                 <p class="text-base sm:text-lg text-slate-400 leading-relaxed">
-                    iPhone 18 Pro merges aerospace quantum photonics with liquid crystalline titanium. Designed for those who demand not just evolution, but a total technological leap.
+                    iPhone 18 Pro merges the A20 Pro chip with a next-generation vapor chamber and 48MP Pro Fusion camera system. Built for iOS 27 and Apple Intelligence.
                 </p>
             </div>
 
@@ -422,7 +373,7 @@
                     <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl group-hover:bg-blue-500/20 transition"></div>
                     <div class="text-4xl sm:text-5xl font-extrabold text-gradient-apple mb-2">1.4nm</div>
                     <div class="text-sm font-bold text-white mb-1">Photonic Architecture</div>
-                    <p class="text-xs text-slate-400 leading-relaxed">A20 Quantum Pro integrates silicon photonics, bypassing copper heat limitations for near-infinite clock stability.</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">A20 Pro integrates a 6-core CPU, 7-core GPU with Neural Accelerators, and a next-generation vapor chamber for sustained Pro performance.</p>
                 </div>
 
                 <div class="glass-card rounded-3xl p-8 border border-white/10 hover:border-purple-500/40 transition duration-300 relative overflow-hidden group">
@@ -472,7 +423,7 @@
 
                     <div class="relative z-10 space-y-3 mb-8">
                         <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-                            Quantum-level processing.
+                            6-core CPU. 7-core GPU. Dual 16-core Neural Engine.
                         </h3>
                         <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
                             The world’s first photon-gated compute fabric. Delivers quantum-level simulations and on-device generative world-building with zero thermal throttling.
@@ -576,26 +527,26 @@
 
                     <div class="relative z-10 space-y-3 mb-8">
                         <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-                            200MP sensor with AI-driven planetary zoom.
+                            48MP Pro Fusion with variable aperture.
                         </h3>
                         <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
-                            Optical liquid prism element coupled with orbital neural image stabilization. Capture crater-level lunar fidelity and deep-sky nebulae in handheld 8K.
+                            48MP Fusion Main with variable aperture (ƒ/1.48 to ƒ/4.0), 48MP Ultra Wide, and 48MP Telephoto. Capture Dolby Vision up to 4K at 120 fps and Center Stage dual capture.
                         </p>
                     </div>
 
                     <!-- Interactive Camera Zoom Simulator -->
                     <div class="relative z-10 w-full rounded-2xl bg-dark-950/80 border border-white/10 p-5 space-y-4">
                         <div class="flex items-center justify-between text-xs">
-                            <span class="text-slate-400">Lossless Optical Zoom Level:</span>
-                            <span id="zoom-indicator" class="font-mono text-purple-400 font-bold text-sm">100x Planetary</span>
+                            <span class="text-slate-400">Main Camera Variable Aperture:</span>
+                            <span id="zoom-indicator" class="font-mono text-purple-400 font-bold text-sm">ƒ/1.48 Wide Open</span>
                         </div>
 
                         <!-- Zoom Selector Buttons -->
                         <div class="grid grid-cols-4 gap-2">
-                            <button onclick="setZoomPreview(1)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="1">1x Wide</button>
-                            <button onclick="setZoomPreview(5)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="5">5x Tele</button>
-                            <button onclick="setZoomPreview(25)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="25">25x Ultra</button>
-                            <button onclick="setZoomPreview(100)" class="zoom-btn py-2 rounded-xl bg-purple-600/40 border border-purple-400 text-xs font-mono text-white transition active" data-zoom="100">100x Lunar</button>
+                            <button onclick="setZoomPreview(1)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="1">ƒ/4.0</button>
+                            <button onclick="setZoomPreview(5)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="5">ƒ/2.8</button>
+                            <button onclick="setZoomPreview(25)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="25">ƒ/1.8</button>
+                            <button onclick="setZoomPreview(100)" class="zoom-btn py-2 rounded-xl bg-purple-600/40 border border-purple-400 text-xs font-mono text-white transition active" data-zoom="100">ƒ/1.48</button>
                         </div>
 
                         <!-- Visual simulation frame -->
@@ -782,9 +733,9 @@
             
             <!-- Legal Notes / Disclaimer -->
             <div class="space-y-2 text-[11px] text-slate-500 border-b border-white/5 pb-8 leading-relaxed">
-                <p>1. Holographic spatial display requires ambient lux conditions between 5 and 5,000 lux. Gesture tracking operational within a 45-degree volumetric cone.</p>
-                <p>2. NeverCharge™ battery utilizes micro-electromechanical kinetic harvesting. Battery endurance based on standard motion patterns of 4,000+ daily steps.</p>
-                <p>3. iPhone 18 Pro, FutureApple, A20 Quantum Pro, and NeverCharge are conceptual marks engineered by Moreno for futuristic demonstration purposes.</p>
+                <p>1. Display has rounded corners. Measured as a standard rectangular shape, the screen is 6.27 inches (iPhone 18 Pro) or 6.86 inches (iPhone 18 Pro Max) diagonally.</p>
+                <p>2. Battery life depends on network configuration, usage, and many other factors. Fast-charging, USB-C, MagSafe, and Qi2 wireless charging supported.</p>
+                <p>3. iPhone 18 Pro, iPhone 18 Pro Max, A20 Pro, and Apple Intelligence specifications are aligned with Apple's official lineup for demonstration in FutureApple by Moreno.</p>
             </div>
 
             <!-- Navigation and Credits -->
@@ -831,27 +782,45 @@
                 }
             });
 
+            const colorOverlay = document.getElementById('phone-color-overlay');
+
             // Color specific styling
-            if (id === 'obsidian') {
-                chassis.style.borderColor = '#20222a';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(80, 100, 255, 0.35)';
-                ambientGlow.style.backgroundColor = 'rgba(59, 130, 246, 0.2)';
-                descEl.textContent = 'Deep light-absorbing stealth black forged with titanium carbide.';
-            } else if (id === 'nebula') {
-                chassis.style.borderColor = '#4a256a';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(168, 85, 247, 0.45)';
-                ambientGlow.style.backgroundColor = 'rgba(168, 85, 247, 0.25)';
-                descEl.textContent = 'Luminescent deep purple that shifts color under direct ambient light.';
-            } else if (id === 'titanium') {
-                chassis.style.borderColor = '#5f636e';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(148, 163, 184, 0.35)';
-                ambientGlow.style.backgroundColor = 'rgba(148, 163, 184, 0.2)';
-                descEl.textContent = 'Precision-machined Grade 6 liquid titanium with micro-brushed texture.';
+            if (id === 'burgundy') {
+                chassis.style.borderColor = '#6b1d35';
+                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(190, 24, 93, 0.45)';
+                if (colorOverlay) {
+                    colorOverlay.style.backgroundColor = '#4a1525';
+                    colorOverlay.style.opacity = '0.35';
+                }
+                ambientGlow.style.backgroundColor = 'rgba(190, 24, 93, 0.25)';
+                descEl.textContent = 'All-new deep burgundy finish engineered for a bold, refined Pro look.';
+            } else if (id === 'glacier') {
+                chassis.style.borderColor = '#7d9db5';
+                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(125, 211, 252, 0.4)';
+                if (colorOverlay) {
+                    colorOverlay.style.backgroundColor = '#7dd3fc';
+                    colorOverlay.style.opacity = '0.28';
+                }
+                ambientGlow.style.backgroundColor = 'rgba(125, 211, 252, 0.22)';
+                descEl.textContent = 'Cool, luminous glacier finish with a subtle metallic sheen.';
             } else if (id === 'silver') {
                 chassis.style.borderColor = '#c0c5d4';
                 chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(224, 231, 255, 0.45)';
+                if (colorOverlay) {
+                    colorOverlay.style.backgroundColor = '#e2e8f0';
+                    colorOverlay.style.opacity = '0.2';
+                }
                 ambientGlow.style.backgroundColor = 'rgba(224, 231, 255, 0.25)';
-                descEl.textContent = 'Mirrored aerospace alloy reflecting clean photons and ultra-minimalism.';
+                descEl.textContent = 'Classic precision-crafted silver with a clean, timeless luster.';
+            } else if (id === 'black') {
+                chassis.style.borderColor = '#272a33';
+                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(100, 116, 139, 0.35)';
+                if (colorOverlay) {
+                    colorOverlay.style.backgroundColor = '#0f172a';
+                    colorOverlay.style.opacity = '0.45';
+                }
+                ambientGlow.style.backgroundColor = 'rgba(100, 116, 139, 0.2)';
+                descEl.textContent = 'Deep, understated black finish built for durability and elegance.';
             }
 
             if (modalSelect) {
@@ -897,17 +866,17 @@
             });
 
             if (level === 1) {
-                indicator.textContent = '1x Wide Lens (24mm)';
-                visual.style.transform = 'scale(0.5)';
+                indicator.textContent = 'ƒ/4.0 Deep Focus (24mm)';
+                visual.style.transform = 'scale(0.65)';
             } else if (level === 5) {
-                indicator.textContent = '5x Optical Periscope (120mm)';
-                visual.style.transform = 'scale(0.85)';
+                indicator.textContent = 'ƒ/2.8 Balanced (24mm)';
+                visual.style.transform = 'scale(0.9)';
             } else if (level === 25) {
-                indicator.textContent = '25x Hybrid Macro (600mm)';
-                visual.style.transform = 'scale(1.3)';
+                indicator.textContent = 'ƒ/1.8 Low Light (24mm)';
+                visual.style.transform = 'scale(1.25)';
             } else if (level === 100) {
-                indicator.textContent = '100x Planetary AI (1,200mm)';
-                visual.style.transform = 'scale(1.8)';
+                indicator.textContent = 'ƒ/1.48 Wide Open (24mm)';
+                visual.style.transform = 'scale(1.6)';
             }
         }
 
