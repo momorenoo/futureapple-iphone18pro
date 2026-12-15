@@ -125,7 +125,7 @@
 
         .phone-body {
             transform-style: preserve-3d;
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
         }
 
         .holo-emitter-grid {
@@ -166,7 +166,6 @@
                 <!-- Logo -->
                 <a href="#hero" class="flex items-center gap-2.5 group">
                     <div class="w-7 h-7 rounded-lg bg-gradient-to-tr from-white/20 via-white/10 to-transparent p-[1px] flex items-center justify-center border border-white/20 group-hover:border-white/50 transition">
-                        <!-- Apple-esque futuristic logo -->
                         <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.07 1.72-.94 2.74 1.01.08 2.03-.49 2.65-1.24z"/>
                         </svg>
@@ -215,7 +214,7 @@
                 </div>
                 <div class="flex items-center gap-6 text-slate-400">
                     <span>From <?= esc($product['priceStarting']) ?> or $49.95/mo.</span>
-                    <a href="#specs" class="text-blue-400 hover:text-blue-300 transition">Full Specifications &rarr;</a>
+                    <a href="#specs" class="text-blue-400 hover:text-blue-300 transition">Full Specifications →</a>
                 </div>
             </div>
         </div>
@@ -243,7 +242,7 @@
             <div class="text-center max-w-4xl mx-auto space-y-4 z-20">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300 mb-2 backdrop-blur-md">
                     <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
-                    <span>Introducing iPhone 18 Pro &amp; Pro Max</span>
+                    <span>Introducing iPhone 18 Pro & Pro Max</span>
                 </div>
 
                 <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-gradient-apple leading-[1.08]">
@@ -317,19 +316,12 @@
                 </div>
 
                 <!-- 3D Smartphone Back Image -->
-                <div id="phone-chassis" class="phone-body relative w-[290px] sm:w-[330px] md:w-[360px] h-[580px] sm:h-[660px] md:h-[710px] rounded-[52px] p-[10px] transition-all duration-500 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9),0_0_50px_rgba(190,24,93,0.35)] bg-gradient-to-b from-[#40434c] via-[#1a1b22] to-[#0d0e13] border-4 border-[#6b1d35]">
-                    
-                    <!-- Outer Titanium Bevel Reflection -->
-                    <div class="absolute inset-0 rounded-[48px] pointer-events-none ring-1 ring-white/20"></div>
-
-                    <!-- Inner Back Image Container -->
-                    <div id="phone-back-glass" class="relative w-full h-full rounded-[44px] overflow-hidden flex items-center justify-center bg-black border border-white/15 transition-all duration-500">
-                        <img id="phone-back-img" src="<?= base_url('images/Apple-iPhone-18-Pro-Max-1.webp') ?>" alt="iPhone 18 Pro Back" class="w-full h-full object-cover transition-all duration-500">
-                        <!-- Dynamic Color Tint Overlay -->
-                        <div id="phone-color-overlay" class="absolute inset-0 pointer-events-none transition-all duration-500 mix-blend-color opacity-35" style="background-color: #4a1525;"></div>
-                    </div>
+                <div id="phone-chassis" class="phone-body relative w-[290px] sm:w-[330px] md:w-[360px] flex items-center justify-center transition-all duration-500">
+                    <img id="phone-back-img"
+                        src="<?= base_url('images/' . esc($finishes[0]['image'])) ?>"
+                        alt="iPhone 18 Pro Back"
+                        class="w-full h-auto object-contain rounded-[48px] drop-shadow-[0_25px_50px_rgba(190,24,93,0.45)] transition-all duration-500">
                 </div>
-
             </div>
 
             <!-- Color Palette Switcher (Interactive) -->
@@ -337,8 +329,9 @@
                 <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">Available in 4 Grade-6 Titanium Finishes</p>
                 <div class="flex items-center justify-center gap-4">
                     <?php foreach ($finishes as $index => $finish): ?>
-                        <button onclick="setPhoneFinish('<?= esc($finish['id']) ?>', '<?= esc($finish['name']) ?>', '<?= esc($finish['hex']) ?>', '<?= esc($finish['accentGlow']) ?>')"
-                                class="finish-btn group relative flex flex-col items-center focus:outline-none <?= $index === 0 ? 'active' : '' ?>"
+                        <button type="button"
+                                onclick="setPhoneFinish('<?= esc($finish['id'], 'js') ?>', '<?= esc($finish['name'], 'js') ?>', '<?= esc($finish['hex'], 'js') ?>', '<?= esc($finish['accentGlow'], 'js') ?>')"
+                                class="finish-btn group relative flex flex-col items-center focus:outline-none cursor-pointer <?= $index === 0 ? 'active' : '' ?>"
                                 data-finish-id="<?= esc($finish['id']) ?>"
                                 title="<?= esc($finish['name']) ?>">
                             <span class="w-8 h-8 rounded-full p-0.5 transition-all duration-300 border-2 <?= $index === 0 ? 'border-white scale-110 shadow-lg' : 'border-white/20 hover:border-white/60' ?>">
@@ -543,10 +536,10 @@
 
                         <!-- Zoom Selector Buttons -->
                         <div class="grid grid-cols-4 gap-2">
-                            <button onclick="setZoomPreview(1)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="1">ƒ/4.0</button>
-                            <button onclick="setZoomPreview(5)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="5">ƒ/2.8</button>
-                            <button onclick="setZoomPreview(25)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="25">ƒ/1.8</button>
-                            <button onclick="setZoomPreview(100)" class="zoom-btn py-2 rounded-xl bg-purple-600/40 border border-purple-400 text-xs font-mono text-white transition active" data-zoom="100">ƒ/1.48</button>
+                            <button type="button" onclick="setZoomPreview(1)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="1">ƒ/4.0</button>
+                            <button type="button" onclick="setZoomPreview(5)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="5">ƒ/2.8</button>
+                            <button type="button" onclick="setZoomPreview(25)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="25">ƒ/1.8</button>
+                            <button type="button" onclick="setZoomPreview(100)" class="zoom-btn py-2 rounded-xl bg-purple-600/40 border border-purple-400 text-xs font-mono text-white transition active" data-zoom="100">ƒ/1.48</button>
                         </div>
 
                         <!-- Visual simulation frame -->
@@ -630,7 +623,7 @@
                             </ul>
                         </div>
 
-                        <button onclick="openPreOrderModal('<?= esc($tier['model']) ?>', '<?= esc($tier['price']) ?>')" class="w-full py-3.5 rounded-full <?= $tier['highlighted'] ? 'bg-blue-600 hover:bg-blue-500 text-white' : 'glass-card hover:bg-white/10 text-white' ?> text-xs font-semibold tracking-wide transition duration-200">
+                        <button type="button" onclick="openPreOrderModal('<?= esc($tier['model'], 'js') ?>', '<?= esc($tier['price'], 'js') ?>')" class="w-full py-3.5 rounded-full <?= $tier['highlighted'] ? 'bg-blue-600 hover:bg-blue-500 text-white' : 'glass-card hover:bg-white/10 text-white' ?> text-xs font-semibold tracking-wide transition duration-200">
                             Configure & Pre-Order
                         </button>
                     </div>
@@ -645,7 +638,7 @@
         <div class="glass-card w-full max-w-lg rounded-3xl p-6 sm:p-8 border border-white/20 shadow-2xl relative text-left animate-in fade-in zoom-in-95 duration-200">
             
             <!-- Close Button -->
-            <button onclick="closePreOrderModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white p-2 rounded-full hover:bg-white/10 transition">
+            <button type="button" onclick="closePreOrderModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white p-2 rounded-full hover:bg-white/10 transition">
                 <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                 </svg>
@@ -719,7 +712,7 @@
                 </div>
                 <h4 class="text-xl font-bold text-white">Reservation Confirmed!</h4>
                 <p class="text-xs text-slate-400 max-w-xs mx-auto">Your priority allocation for iPhone 18 Pro has been secured. Check your email for keynote streaming credentials.</p>
-                <button onclick="closePreOrderModal()" class="px-6 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium transition">
+                <button type="button" onclick="closePreOrderModal()" class="px-6 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium transition">
                     Done
                 </button>
             </div>
@@ -743,7 +736,7 @@
                 
                 <div class="flex items-center gap-3">
                     <span class="font-bold text-slate-200">FutureApple</span>
-                    <span>&bull;</span>
+                    <span>•</span>
                     <span>Creator / Developer: <strong class="text-slate-200"><?= esc($meta['author']) ?></strong></span>
                 </div>
 
@@ -754,7 +747,7 @@
                 </div>
 
                 <div>
-                    <p>Copyright &copy; <?= esc($meta['year']) ?> <?= esc($meta['author']) ?> &mdash; FutureApple Tech.</p>
+                    <p>Copyright © <?= esc($meta['year']) ?> <?= esc($meta['author']) ?> — FutureApple Tech.</p>
                 </div>
             </div>
 
@@ -763,12 +756,22 @@
 
     <!-- ==================== VANILLA JAVASCRIPT INTERACTIONS ==================== -->
     <script>
+        const baseUrl = "<?= base_url('images/') ?>";
+        const finishesData = <?= json_encode(array_column($finishes, 'image', 'id')) ?>;
+
         // Interactive Finish Switcher
         function setPhoneFinish(id, name, hex, glow) {
             const chassis = document.getElementById('phone-chassis');
             const ambientGlow = document.getElementById('ambient-glow-primary');
             const descEl = document.getElementById('finish-desc');
             const modalSelect = document.getElementById('modal-finish-select');
+            const imgEl = document.getElementById('phone-back-img');
+
+            // Ganti gambar dari public/images sesuai id warna
+            if (imgEl && finishesData[id]) {
+                imgEl.src = baseUrl + finishesData[id];
+                imgEl.alt = `iPhone 18 Pro - ${name}`;
+            }
 
             // Update Active Buttons
             document.querySelectorAll('.finish-btn').forEach(btn => {
@@ -782,43 +785,22 @@
                 }
             });
 
-            const colorOverlay = document.getElementById('phone-color-overlay');
-
             // Color specific styling
+           // Color specific styling
             if (id === 'burgundy') {
-                chassis.style.borderColor = '#6b1d35';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(190, 24, 93, 0.45)';
-                if (colorOverlay) {
-                    colorOverlay.style.backgroundColor = '#4a1525';
-                    colorOverlay.style.opacity = '0.35';
-                }
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(190, 24, 93, 0.45))';
                 ambientGlow.style.backgroundColor = 'rgba(190, 24, 93, 0.25)';
                 descEl.textContent = 'All-new deep burgundy finish engineered for a bold, refined Pro look.';
             } else if (id === 'glacier') {
-                chassis.style.borderColor = '#7d9db5';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(125, 211, 252, 0.4)';
-                if (colorOverlay) {
-                    colorOverlay.style.backgroundColor = '#7dd3fc';
-                    colorOverlay.style.opacity = '0.28';
-                }
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(125, 211, 252, 0.4))';
                 ambientGlow.style.backgroundColor = 'rgba(125, 211, 252, 0.22)';
                 descEl.textContent = 'Cool, luminous glacier finish with a subtle metallic sheen.';
             } else if (id === 'silver') {
-                chassis.style.borderColor = '#c0c5d4';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(224, 231, 255, 0.45)';
-                if (colorOverlay) {
-                    colorOverlay.style.backgroundColor = '#e2e8f0';
-                    colorOverlay.style.opacity = '0.2';
-                }
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(224, 231, 255, 0.45))';
                 ambientGlow.style.backgroundColor = 'rgba(224, 231, 255, 0.25)';
                 descEl.textContent = 'Classic precision-crafted silver with a clean, timeless luster.';
             } else if (id === 'black') {
-                chassis.style.borderColor = '#272a33';
-                chassis.style.boxShadow = '0 25px 60px -15px rgba(0,0,0,0.9), 0 0 60px rgba(100, 116, 139, 0.35)';
-                if (colorOverlay) {
-                    colorOverlay.style.backgroundColor = '#0f172a';
-                    colorOverlay.style.opacity = '0.45';
-                }
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(100, 116, 139, 0.35))';
                 ambientGlow.style.backgroundColor = 'rgba(100, 116, 139, 0.2)';
                 descEl.textContent = 'Deep, understated black finish built for durability and elegance.';
             }
@@ -915,12 +897,14 @@
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
 
         function closeMobileMenu() {
-            mobileMenu.classList.add('hidden');
+            if (mobileMenu) mobileMenu.classList.add('hidden');
         }
 
         // Storage radio button interactive selection

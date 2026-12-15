@@ -34,6 +34,7 @@ class Iphone extends BaseController
                     'name'        => 'Burgundy',
                     'hex'         => '#4a1525',
                     'accentGlow'  => 'rgba(190, 24, 93, 0.45)',
+                    'image'       => 'burgundy.png',
                     'description' => 'All-new deep burgundy finish engineered for a bold, refined Pro look.',
                 ],
                 [
@@ -41,6 +42,7 @@ class Iphone extends BaseController
                     'name'        => 'Glacier',
                     'hex'         => '#9ab4c8',
                     'accentGlow'  => 'rgba(125, 211, 252, 0.45)',
+                    'image'       => 'glacier.png',
                     'description' => 'Cool, luminous glacier finish with a subtle metallic sheen.',
                 ],
                 [
@@ -48,6 +50,7 @@ class Iphone extends BaseController
                     'name'        => 'Silver',
                     'hex'         => '#d9dde8',
                     'accentGlow'  => 'rgba(224, 231, 255, 0.6)',
+                    'image'       => 'white.png',
                     'description' => 'Classic precision-crafted silver with a clean, timeless luster.',
                 ],
                 [
@@ -55,6 +58,7 @@ class Iphone extends BaseController
                     'name'        => 'Black',
                     'hex'         => '#111317',
                     'accentGlow'  => 'rgba(100, 116, 139, 0.45)',
+                    'image'       => 'black.png',
                     'description' => 'Deep, understated black finish built for durability and elegance.',
                 ],
             ],
@@ -167,7 +171,6 @@ class Iphone extends BaseController
                 ],
             ],
         ];
-
         return view('iphone_18_pro', $data);
     }
 }
