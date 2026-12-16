@@ -3,8 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="xWbHcmDQfr3I5Bq_L8YDsGLdbxPFZX8amULfhFlukXU" />    <meta name="description" content="<?= esc($meta['description']) ?>">
-    <meta name="author" content="<?= esc($meta['author']) ?>">
     <link rel="canonical" href="<?= esc($meta['canonical']) ?>">
 
     <!-- Inter / SF Pro-inspired Typography -->
