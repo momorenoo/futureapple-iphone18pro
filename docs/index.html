@@ -1,11 +1,1040 @@
+<!-- DEBUG-VIEW START 1 APPPATH\Views\iphone_18_pro.php -->
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
 <head>
-    <title>403 Forbidden</title>
+<script  id="debugbar_loader" data-time="1797462788.332760" src="http://localhost:8080/index.php?debugbar"></script><script  id="debugbar_dynamic_script"></script><style  id="debugbar_dynamic_style"></style><script class="kint-rich-script">"use strict";(()=>{function m(n){if(!(n instanceof Element))throw new Error("Invalid argument to dedupeElement()");let t=n.ownerDocument,e=E(n);for(let s of t.querySelectorAll(e))n!==s&&s.parentNode.removeChild(s)}function d(n){return n instanceof Element?n.ownerDocument.contains(n):!1}function E(n){if(!(n instanceof Element))throw new Error("Invalid argument to buildClassSelector()");return[n.nodeName,...n.classList].join(".")}function f(n){if(!(n instanceof Element))throw new Error("Invalid argument to selectText()");let t=n.ownerDocument,e=t.getSelection(),s=t.createRange();s.selectNodeContents(n),e.removeAllRanges(),e.addRange(s)}function I(n,t){let e;return function(...s){clearTimeout(e),e=setTimeout(function(){n(...s)},t)}}function x(n){if(!(n instanceof Element))throw new Error("Invalid argument to offsetTop()");return n.offsetTop+(n.offsetParent?x(n.offsetParent):0)}var u=class n{static#e=new Set;static toggleSearchBox(t,e){let s=t.querySelector(".kint-search"),i=t.parentNode;if(s)if(s.classList.toggle("kint-show",e)){if(s.focus(),s.select(),!n.#e.has(s)){let r=i.querySelectorAll("dl").length,o=200;r>1e4&&(o=700),s.addEventListener("keyup",I(n.#t.bind(null,s),o)),n.#e.add(s)}n.#t(s)}else i.classList.remove("kint-search-root")}static#t(t){let e=t.closest(".kint-parent")?.parentNode;if(e)if(t.classList.contains("kint-show")&&t.value.length){let s=e.dataset.lastSearch;if(e.classList.add("kint-search-root"),s!==t.value){e.dataset.lastSearch=t.value,e.classList.remove("kint-search-match");for(let i of e.querySelectorAll(".kint-search-match"))i.classList.remove("kint-search-match");n.#s(e,t.value.toUpperCase())}}else e.classList.remove("kint-search-root")}static#s(t,e){let s=t.cloneNode(!0);for(let c of s.querySelectorAll(".access-path"))c.remove();if(!s.textContent.toUpperCase().includes(e))return;t.classList.add("kint-search-match");let i=t.firstElementChild;for(;i&&i.tagName!=="DT";)i=i.nextElementSibling;if(!i)return;let r=a.getChildContainer(i);if(!r)return;let o,l;for(let c of r.children)c.tagName==="DL"?n.#s(c,e):c.tagName==="UL"&&(c.classList.contains("kint-tabs")?o=c.children:c.classList.contains("kint-tab-contents")&&(l=c.children));if(!(!o||o.length!==l?.length))for(let c=o.length;c--;){let k=!1,F=!1;o[c].textContent.toUpperCase().includes(e)&&(k=!0);let O=l[c].cloneNode(!0);for(let v of O.querySelectorAll(".access-path"))v.remove();if(O.textContent.toUpperCase().includes(e)&&(k=!0,F=!0),k&&o[c].classList.add("kint-search-match"),F)for(let v of l[c].children)v.tagName==="DL"&&n.#s(v,e)}}};var g=class{static sort(t,e){let s=t.dataset.kintTableSort,i=parseInt(s)===e?-1:1,r=t.tBodies[0];[...r.rows].sort(function(o,l){o=o.cells[e].textContent.trim().toLocaleLowerCase(),l=l.cells[e].textContent.trim().toLocaleLowerCase();let c=0;return!isNaN(o)&&!isNaN(l)?(o=parseFloat(o),l=parseFloat(l),c=o-l):isNaN(o)&&!isNaN(l)?c=1:isNaN(l)&&!isNaN(o)?c=-1:c=(""+o).localeCompare(""+l),c*i}).forEach(o=>r.appendChild(o)),i<0?t.dataset.kintTableSort=null:t.dataset.kintTableSort=e}};var a=class n{#e;#t;#s;constructor(t){if(!(t instanceof h))throw new Error("Invalid argument to Rich.constructor()");this.#e=t,this.#e.runOnInit(this.#i.bind(this));let e=new q(this,t);new b(this,t.window,e)}#i(){let t=this.#e.window.document;if(d(this.#t)||(this.#t=t.querySelector("style.kint-rich-style")),this.#t&&m(this.#t),t.querySelector(".kint-rich.kint-file")){this.setupFolder(t);let e=this.#s.querySelector("dd.kint-foldout"),s=Array.from(t.querySelectorAll(".kint-rich.kint-file"));for(let i of s)i.parentNode!==e&&e.appendChild(i);this.#s.classList.add("kint-show")}}addToFolder(t){let e=t.closest(".kint-rich");if(!e)throw new Error("Bad addToFolder");let s=this.#e.window.document;if(this.setupFolder(s),this.folder.contains(t))throw new Error("Bad addToFolder");let i=this.#s.querySelector("dd.kint-foldout"),r=t.closest(".kint-parent, .kint-rich"),o=Array.from(e.querySelectorAll(".kint-folder-trigger"));if(e===r||e.querySelectorAll(".kint-rich > dl").length===1){for(let l of o)l.remove();e.classList.add("kint-file"),i.insertBefore(e,i.firstChild)}else{let l=s.createElement("div");l.classList.add("kint-rich"),l.classList.add("kint-file"),l.appendChild(r.closest(".kint-rich > dl"));let c=e.lastElementChild;c.matches(".kint-rich > footer")&&l.appendChild(c.cloneNode(!0));for(let k of o)k.remove();i.insertBefore(l,i.firstChild)}n.toggle(this.#s.querySelector(".kint-parent"),!0)}setupFolder(t){if(this.#s)d(this.#s)||(this.#s=t.querySelector(".kint-rich.kint-folder"));else{let e=t.createElement("template");e.innerHTML='<div class="kint-rich kint-folder"><dl><dt class="kint-parent"><nav></nav>Kint</dt><dd class="kint-foldout"></dd></dl></div>',this.#s=e.content.firstChild,t.body.appendChild(this.#s)}}get folder(){return d(this.#s)||(this.#s=this.#e.window.document.querySelector(".kint-rich.kint-folder")),this.#s&&m(this.#s),this.#s}isFolderOpen(){let t=this.#s?.querySelector("dd.kint-foldout");if(t)return t.previousSibling.classList.contains("kint-show")}static getChildContainer(t){let e=t.nextElementSibling;for(;e&&!e.matches("dd");)e=e.nextElementSibling;return e}static toggle(t,e){let s=n.getChildContainer(t);s&&(e=t.classList.toggle("kint-show",e),n.#n(s,e))}static switchTab(t){t.parentNode.getElementsByClassName("kint-active-tab")[0].classList.remove("kint-active-tab"),t.classList.add("kint-active-tab");let e=t,s=0;for(;e=e.previousElementSibling;)s++;let i=t.parentNode.nextSibling.children;for(let r=i.length;r--;)r===s?(i[r].classList.add("kint-show"),n.#n(i[r],!0)):i[r].classList.remove("kint-show")}static toggleChildren(t,e){let s=n.getChildContainer(t);if(!s)return;e===void 0&&(e=t.classList.contains("kint-show"));let i=Array.from(s.getElementsByClassName("kint-parent"));for(let r of i)r.classList.toggle("kint-show",e)}static toggleAccessPath(t,e){let s=t.querySelector(".access-path");s?.classList.toggle("kint-show",e)&&f(s)}static#n(t,e){if(t.children.length===2&&t.lastElementChild.matches("ul.kint-tab-contents"))for(let s of t.lastElementChild.children)s.matches("li.kint-show")&&(t=s);if(t.children.length===1&&t.firstElementChild.matches("dl")){let s=t.firstElementChild.firstElementChild;s?.classList?.contains("kint-parent")&&n.toggle(s,e)}}},b=class{#e;#t;#s;#i=null;#n=null;#o=0;constructor(t,e,s){this.#e=t,this.#t=s,this.#s=e,this.#s.addEventListener("click",this.#a.bind(this),!0)}#r(){clearTimeout(this.#i),this.#i=setTimeout(this.#l.bind(this),250)}#l(){clearTimeout(this.#i),this.#i=null,this.#n=null,this.#o=0}#c(){let t=this.#n;if(!t.matches(".kint-parent > nav"))return;let e=t.parentNode;if(this.#o===1)a.toggleChildren(e),this.#t.onTreeChanged(),this.#r(),this.#o=2;else if(this.#o===2){this.#l();let s=e.classList.contains("kint-show"),i=this.#e.folder?.querySelector(".kint-parent"),r=Array.from(this.#s.document.getElementsByClassName("kint-parent"));for(let o of r)o!==i&&o.classList.toggle("kint-show",s);this.#t.onTreeChanged(),this.#t.scrollToFocus()}}#a(t){if(this.#o){this.#c();return}let e=t.target;if(!e.closest(".kint-rich"))return;if(e.tagName==="DFN"&&f(e),e.tagName==="TH"){t.ctrlKey||g.sort(e.closest("table"),e.cellIndex);return}if(e.tagName==="LI"&&e.parentNode.className==="kint-tabs"){if(e.className!=="kint-active-tab"){let i=e.closest("dl")?.querySelector(".kint-parent > nav")??e;a.switchTab(e),this.#t.onTreeChanged(),this.#t.setCursor(i)}return}let s=e.closest("dt");if(e.tagName==="NAV")e.parentNode.tagName==="FOOTER"?(this.#t.setCursor(e),e.parentNode.classList.toggle("kint-show")):s?.classList.contains("kint-parent")&&(a.toggle(s),this.#t.onTreeChanged(),this.#t.setCursor(e),this.#r(),this.#o=1,this.#n=e);else if(e.classList.contains("kint-access-path-trigger"))s&&a.toggleAccessPath(s);else if(e.classList.contains("kint-search-trigger"))s?.matches(".kint-rich > dl > dt.kint-parent")&&u.toggleSearchBox(s);else if(e.classList.contains("kint-folder-trigger")){if(s?.matches(".kint-rich > dl > dt.kint-parent"))this.#e.addToFolder(e),this.#t.onTreeChanged(),this.#t.setCursor(s.querySelector("nav")),this.#t.scrollToFocus();else if(e.parentNode.tagName==="FOOTER"){let i=e.closest(".kint-rich").querySelector(".kint-parent > nav, .kint-rich > footer > nav");this.#e.addToFolder(e),this.#t.onTreeChanged(),this.#t.setCursor(i),this.#t.scrollToFocus()}}else e.classList.contains("kint-search")||(e.tagName==="PRE"&&t.detail===3?f(e):e.closest(".kint-source")&&t.detail===3?f(e.closest(".kint-source")):e.classList.contains("access-path")?f(e):e.tagName!=="A"&&s?.classList.contains("kint-parent")&&(a.toggle(s),this.#t.onTreeChanged(),this.#t.setCursor(s.querySelector("nav"))))}},j=65,G=68,A=70,S=72,K=74,D=75,p=76,V=83,P=9,T=13,B=27,L=32,N=37,R=38,C=39,H=40,M=".kint-rich .kint-parent > nav, .kint-rich > footer > nav, .kint-rich .kint-tabs > li:not(.kint-active-tab)",q=class{#e=[];#t=0;#s=!1;#i;#n;constructor(t,e){this.#i=t,this.#n=e.window,this.#n.addEventListener("keydown",this.#c.bind(this),!0),e.runOnInit(this.onTreeChanged.bind(this))}scrollToFocus(){let t=this.#e[this.#t];if(!t)return;let e=this.#i.folder;if(t===e?.querySelector(".kint-parent > nav"))return;let s=x(t);if(this.#i.isFolderOpen()){let i=e.querySelector("dd.kint-foldout");i.scrollTo(0,s-i.clientHeight/2)}else this.#n.scrollTo(0,s-this.#n.innerHeight/2)}onTreeChanged(){let t=this.#e[this.#t];this.#e=[];let e=this.#i.folder,s=e?.querySelector(".kint-parent > nav"),i=this.#n.document;this.#i.isFolderOpen()&&(i=e,this.#e.push(s));let r=Array.from(i.querySelectorAll(M));for(let o of r)o.offsetParent!==null&&o!==s&&this.#e.push(o);if(s&&!this.#i.isFolderOpen()&&this.#e.push(s),this.#e.length===0){this.#s=!1,this.#r();return}t&&this.#e.indexOf(t)!==-1?this.#t=this.#e.indexOf(t):this.#r()}setCursor(t){if(this.#i.isFolderOpen()&&!this.#i.folder.contains(t)||!t.matches(M))return!1;let e=this.#e.indexOf(t);if(e===-1&&(this.onTreeChanged(),e=this.#e.indexOf(t)),e!==-1){if(e!==this.#t)return this.#t=e,this.#r(),!0;this.#e[e]?.classList.remove("kint-weak-focus")}else console.error("setCursor failed to find target in list",t),console.info("Please report this as a bug in Kint at https://github.com/kint-php/kint");return!1}#o(t){if(this.#e.length===0)return this.#t=0,null;for(this.#t+=t;this.#t<0;)this.#t+=this.#e.length;for(;this.#t>=this.#e.length;)this.#t-=this.#e.length;return this.#r(),this.#t}#r(){let t=this.#n.document.querySelector(".kint-focused");t&&(t.classList.remove("kint-focused"),t.classList.remove("kint-weak-focus")),this.#s&&this.#e[this.#t]?.classList.add("kint-focused")}#l(t){let e=t.closest(".kint-rich .kint-parent ~ dd")?.parentNode.querySelector(".kint-parent > nav");e&&(this.setCursor(e),this.scrollToFocus())}#c(t){if(t.keyCode===B&&t.target.matches(".kint-search")){t.target.blur(),this.#s&&this.#r();return}if(t.target!==this.#n.document.body||t.altKey||t.ctrlKey)return;if(t.keyCode===G){if(this.#s)this.#s=!1;else{if(this.#s=!0,this.onTreeChanged(),this.#e.length===0){this.#s=!1;return}this.scrollToFocus()}this.#r(),t.preventDefault();return}else if(t.keyCode===B){this.#s&&(this.#s=!1,this.#r(),t.preventDefault());return}else if(!this.#s)return;t.preventDefault(),d(this.#e[this.#t])||this.onTreeChanged();let e=this.#e[this.#t];if([P,R,D,H,K].includes(t.keyCode)){t.keyCode===P?this.#o(t.shiftKey?-1:1):t.keyCode===R||t.keyCode===D?this.#o(-1):(t.keyCode===H||t.keyCode===K)&&this.#o(1),this.scrollToFocus();return}if(e.tagName==="LI"&&[L,T,C,p,N,S].includes(t.keyCode)){t.keyCode===L||t.keyCode===T?(a.switchTab(e),this.onTreeChanged()):t.keyCode===C||t.keyCode===p?this.#o(1):(t.keyCode===N||t.keyCode===S)&&this.#o(-1),this.scrollToFocus();return}if(e.parentNode.tagName==="FOOTER"&&e.closest(".kint-rich")){if(t.keyCode===L||t.keyCode===T)e.parentNode.classList.toggle("kint-show");else if(t.keyCode===N||t.keyCode===S)if(e.parentNode.classList.contains("kint-show"))e.parentNode.classList.remove("kint-show");else{this.#l(e.closest(".kint-rich"));return}else if(t.keyCode===C||t.keyCode===p)e.parentNode.classList.add("kint-show");else if(t.keyCode===A&&!this.#i.isFolderOpen()&&e.matches(".kint-rich > footer > nav")){let i=e.closest(".kint-rich").querySelector(".kint-parent > nav, .kint-rich > footer > nav");this.#i.addToFolder(e),this.onTreeChanged(),this.setCursor(i),this.scrollToFocus()}return}let s=e.closest(".kint-parent");if(s){if(t.keyCode===j){a.toggleAccessPath(s);return}if(t.keyCode===A){!this.#i.isFolderOpen()&&s.matches(".kint-rich:not(.kint-folder) > dl > .kint-parent")&&(this.#i.addToFolder(e),this.onTreeChanged(),this.setCursor(e),this.scrollToFocus());return}if(t.keyCode===V){let i=s.closest(".kint-rich > dl")?.querySelector(".kint-search")?.closest(".kint-parent");if(i){e.classList.add("kint-weak-focus"),u.toggleSearchBox(i,!0);return}}if(t.keyCode===L||t.keyCode===T){a.toggle(s),this.onTreeChanged();return}if([C,p,N,S].includes(t.keyCode)){let i=s.classList.contains("kint-show");if(t.keyCode===C||t.keyCode===p){i&&a.toggleChildren(s,!0),a.toggle(s,!0),this.onTreeChanged();return}else if(i){a.toggleChildren(s,!1),a.toggle(s,!1),this.onTreeChanged();return}else{this.#l(s);return}}}}};var y=class{#e;#t;constructor(t){if(!(t instanceof h))throw new Error("Invalid argument to Plain.constructor()");this.#e=t.window,t.runOnInit(this.#s.bind(this))}#s(){d(this.#t)||(this.#t=this.#e.document.querySelector("style.kint-plain-style")),this.#t&&m(this.#t)}};var w=class{#e;constructor(t){if(!(t instanceof h))throw new Error("Invalid argument to Microtime.constructor()");this.#e=t.window,t.runOnInit(this.#t.bind(this))}#t(){let t={},e=this.#e.document.querySelectorAll("[data-kint-microtime-group]");for(let s of e){let i=s.querySelector(".kint-microtime-lap");if(!i)continue;let r=s.dataset.kintMicrotimeGroup,o=parseFloat(i.textContent),l=parseFloat(s.querySelector(".kint-microtime-avg").textContent);t[r]??={min:o,max:o,avg:l},t[r].min>o&&(t[r].min=o),t[r].max<o&&(t[r].max=o),t[r].avg=l}for(let s of e){let i=s.querySelector(".kint-microtime-lap");if(!i)continue;let r=parseFloat(i.textContent),o=t[s.dataset.kintMicrotimeGroup];if(s.querySelector(".kint-microtime-avg").textContent=o.avg,!(r===o.min&&r===o.max))if(s.classList.add("kint-microtime-js"),r>o.avg){let l=(r-o.avg)/(o.max-o.avg);i.style.background="hsl("+(40-40*l)+", 100%, 65%)"}else{let l=0;o.avg!==o.min&&(l=(o.avg-r)/(o.avg-o.min)),i.style.background="hsl("+(40+80*l)+", 100%, 65%)"}}}};var U=Symbol(),h=class n{static#e=null;#t;#s=[];#i=new Set;static init(t){return n.#e??=new n(t,U),n.#e.#n(),n.#e.runOnLoad(n.#r),n.#e}get window(){return this.#t}constructor(t,e){if(U!==e)throw new Error("Kint constructor is private. Use Kint.init()");if(!(t instanceof Window))throw new Error("Invalid argument to Kint.init()");this.#t=t,this.runOnInit(this.#o.bind(this)),new y(this),new a(this),new w(this)}runOnLoad(t){if(this.#t.document.readyState==="complete")try{t()}catch{}else this.#t.addEventListener("load",t)}runOnInit(t){this.#s.push(t)}#n(){this.#t.document.currentScript&&(this.#i.add(E(window.document.currentScript)),window.document.currentScript.remove())}#o(){for(let t of this.#i.keys())for(let e of this.#t.document.querySelectorAll(t))e.remove()}static#r(){for(let t of n.#e.#s)t()}};window.Kint||(window.Kint=h);window.Kint.init(window);})();
+</script><style class="kint-rich-style">.kint-rich{--spacing: 4px;--nav-size: 15px;--backdrop-color: rgba(255, 255, 255, 0.9);--main-background: #e0eaef;--secondary-background: #c1d4df;--text-color: #1d1e1e;--variable-name-color: #1d1e1e;--variable-type-color: #0092db;--variable-type-color-hover: #5cb730;--border-color: #b6cedb;--border-color-hover: #0092db;--border: 1px solid var(--border-color);--foldout-max-size: calc(100vh - 100px);--foldout-zindex: 999999;--caret-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 150'><g stroke-width='2' fill='%23FFF'><path d='M1 1h28v28H1zm5 14h18m-9 9V6M1 61h28v28H1zm5 14h18' stroke='%23379'/><path d='M1 31h28v28H1zm5 14h18m-9 9V36M1 91h28v28H1zm5 14h18' stroke='%235A3'/><path d='M1 121h28v28H1zm5 5l18 18m-18 0l18-18' stroke='%23CCC'/></g></svg>");--ap-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><g stroke='%23000' fill='transparent'><path d='M2 8h3m3 3v3M8 2v3m3 3h3M3 8' stroke-width='2' stroke-linecap='round'/><circle stroke-width='1.5' r='4.5' cx='8' cy='8'/></g></svg>");--folder-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M2 2h4l2 2h6v9H2V2h2' stroke-width='2' stroke='%23000' fill='transparent' stroke-linejoin='round'/></svg>");--search-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><g stroke='%23000' fill='transparent'><path d='M2 14l3-3' stroke-linecap='round' stroke-width='3'/><circle stroke-width='2' r='5' cx='9' cy='7'/></g></svg>");font-size:13px;overflow-x:auto;white-space:nowrap;background:var(--backdrop-color);direction:ltr;contain:content}.kint-rich.kint-folder{position:fixed;bottom:0;left:0;right:0;z-index:var(--foldout-zindex);width:100%;margin:0;display:block}.kint-rich.kint-folder dd.kint-foldout{max-height:var(--foldout-max-size);padding-right:calc(var(--spacing)*2);overflow-y:scroll;display:none}.kint-rich.kint-folder dd.kint-foldout.kint-show{display:block}.kint-rich::selection{background:var(--border-color-hover);color:var(--text-color)}.kint-rich .kint-focused{box-shadow:0 0 3px 3px var(--variable-type-color-hover)}.kint-rich .kint-focused.kint-weak-focus{box-shadow:0 0 3px 1px color-mix(in srgb, var(--variable-type-color-hover) 50%, transparent)}.kint-rich,.kint-rich::before,.kint-rich::after,.kint-rich *,.kint-rich *::before,.kint-rich *::after{box-sizing:border-box;border-radius:0;color:var(--text-color);float:none !important;font-family:Consolas,Menlo,Monaco,Lucida Console,Liberation Mono,DejaVu Sans Mono,Bitstream Vera Sans Mono,Courier New,monospace,serif;line-height:15px;margin:0;padding:0;text-align:left}.kint-rich{margin:calc(var(--spacing)*2) 0}.kint-rich dt,.kint-rich dl{width:auto}.kint-rich dt,.kint-rich div.access-path{background:var(--main-background);border:var(--border);color:var(--text-color);display:block;font-weight:bold;list-style:none outside none;overflow:auto;padding:var(--spacing)}.kint-rich dt:hover,.kint-rich div.access-path:hover{border-color:var(--border-color-hover)}.kint-rich>dl dl{padding:0 0 0 calc(var(--spacing)*3)}.kint-rich dt.kint-parent>nav,.kint-rich>footer>nav{background:var(--caret-image) no-repeat scroll 0 0/var(--nav-size) 75px rgba(0,0,0,0);cursor:pointer;display:inline-block;height:var(--nav-size);width:var(--nav-size);margin-right:3px;vertical-align:middle}.kint-rich dt.kint-parent:hover>nav,.kint-rich>footer>nav:hover{background-position:0 25%}.kint-rich dt.kint-parent.kint-show>nav,.kint-rich>footer.kint-show>nav{background-position:0 50%}.kint-rich dt.kint-parent.kint-show:hover>nav,.kint-rich>footer.kint-show>nav:hover{background-position:0 75%}.kint-rich dt.kint-parent.kint-locked>nav{background-position:0 100%}.kint-rich dt.kint-parent+dd{display:none;border-left:1px dashed var(--border-color);contain:strict}.kint-rich dt.kint-parent.kint-show+dd{display:block;contain:content}.kint-rich var,.kint-rich var a{color:var(--variable-type-color);font-style:normal}.kint-rich dt:hover var,.kint-rich dt:hover var a{color:var(--variable-type-color-hover)}.kint-rich dfn{font-style:normal;font-family:monospace;color:var(--variable-name-color)}.kint-rich pre{color:var(--text-color);margin:0 0 0 calc(var(--spacing)*3);padding:5px;overflow-y:hidden;border-top:0;border:var(--border);background:var(--main-background);display:block;word-break:normal}.kint-rich .kint-access-path-trigger,.kint-rich .kint-folder-trigger,.kint-rich .kint-search-trigger{background:color-mix(in srgb, var(--text-color) 80%, transparent);border-radius:3px;padding:2px;height:var(--nav-size);width:var(--nav-size);font-size:var(--nav-size);margin-left:5px;font-weight:bold;text-align:center;line-height:1;float:right !important;cursor:pointer;position:relative;overflow:hidden}.kint-rich .kint-access-path-trigger::before,.kint-rich .kint-folder-trigger::before,.kint-rich .kint-search-trigger::before{display:block;content:"";width:100%;height:100%;background:var(--main-background);mask:center/contain no-repeat alpha}.kint-rich .kint-access-path-trigger:hover,.kint-rich .kint-folder-trigger:hover,.kint-rich .kint-search-trigger:hover{background:var(--main-background)}.kint-rich .kint-access-path-trigger:hover::before,.kint-rich .kint-folder-trigger:hover::before,.kint-rich .kint-search-trigger:hover::before{background:var(--text-color)}.kint-rich .kint-access-path-trigger::before{mask-image:var(--ap-image)}.kint-rich .kint-folder-trigger::before{mask-image:var(--folder-image)}.kint-rich .kint-search-trigger::before{mask-image:var(--search-image)}.kint-rich input.kint-search{display:none;border:var(--border);border-top-width:0;border-bottom-width:0;padding:var(--spacing);float:right !important;margin:calc(var(--spacing)*-1) 0;color:var(--variable-name-color);background:var(--secondary-background);height:calc(var(--nav-size) + var(--spacing)*2);width:calc(var(--nav-size)*10);position:relative;z-index:100}.kint-rich input.kint-search.kint-show{display:block}.kint-rich .kint-search-root ul.kint-tabs>li:not(.kint-search-match){background:var(--secondary-background);filter:saturate(0);opacity:.5}.kint-rich .kint-search-root dl:not(.kint-search-match){opacity:.5}.kint-rich .kint-search-root dl:not(.kint-search-match)>dt{background:var(--main-background);filter:saturate(0)}.kint-rich .kint-search-root dl:not(.kint-search-match) dl,.kint-rich .kint-search-root dl:not(.kint-search-match) ul.kint-tabs>li:not(.kint-search-match){opacity:1}.kint-rich div.access-path{background:var(--secondary-background);display:none;margin-top:5px;padding:4px;white-space:pre}.kint-rich div.access-path.kint-show{display:block}.kint-rich footer{padding:0 3px 3px;font-size:9px;background:rgba(0,0,0,0)}.kint-rich footer>.kint-folder-trigger{background:rgba(0,0,0,0)}.kint-rich footer>.kint-folder-trigger::before{background:var(--text-color)}.kint-rich footer nav{height:10px;width:10px;background-size:10px 50px}.kint-rich footer>ol{display:none;margin-left:32px}.kint-rich footer.kint-show>ol{display:block}.kint-rich a{color:var(--text-color);text-shadow:none;text-decoration:underline}.kint-rich a:hover{color:var(--variable-name-color);border-bottom:1px dotted var(--variable-name-color)}.kint-rich ul{list-style:none;padding-left:calc(var(--spacing)*3)}.kint-rich ul:not(.kint-tabs) li{border-left:1px dashed var(--border-color)}.kint-rich ul:not(.kint-tabs) li>dl{border-left:none}.kint-rich ul.kint-tabs{margin:0 0 0 calc(var(--spacing)*3);padding-left:0;background:var(--main-background);border:var(--border);border-top:0}.kint-rich ul.kint-tabs>li{background:var(--secondary-background);border:var(--border);cursor:pointer;display:inline-block;height:calc(var(--spacing)*6);margin:calc(var(--spacing)/2);padding:0 calc(2px + var(--spacing)*2.5);vertical-align:top}.kint-rich ul.kint-tabs>li:hover,.kint-rich ul.kint-tabs>li.kint-active-tab:hover{border-color:var(--border-color-hover);color:var(--variable-type-color-hover)}.kint-rich ul.kint-tabs>li.kint-active-tab{background:var(--main-background);border-top:0;margin-top:-1px;height:27px;line-height:24px}.kint-rich ul.kint-tabs>li:not(.kint-active-tab){line-height:calc(var(--spacing)*5)}.kint-rich ul.kint-tabs li+li{margin-left:0}.kint-rich ul.kint-tab-contents>li{display:none;contain:strict}.kint-rich ul.kint-tab-contents>li.kint-show{display:block;contain:content}.kint-rich dt:hover+dd>ul>li.kint-active-tab{border-color:var(--border-color-hover);color:var(--variable-type-color-hover)}.kint-rich dt>.kint-color-preview{width:var(--nav-size);height:var(--nav-size);display:inline-block;vertical-align:middle;margin-left:10px;border:var(--border);background-color:#ccc;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2 2"><path fill="%23FFF" d="M0 0h1v2h1V1H0z"/></svg>');background-size:min(20px,100%)}.kint-rich dt>.kint-color-preview:hover{border-color:var(--border-color-hover)}.kint-rich dt>.kint-color-preview>div{width:100%;height:100%}.kint-rich table{border-collapse:collapse;empty-cells:show;border-spacing:0}.kint-rich table *{font-size:12px}.kint-rich table dt{background:none;padding:calc(var(--spacing)/2)}.kint-rich table dt .kint-parent{min-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kint-rich table td,.kint-rich table th{border:var(--border);padding:calc(var(--spacing)/2);vertical-align:center}.kint-rich table th{cursor:alias}.kint-rich table td:first-child,.kint-rich table th{font-weight:bold;background:var(--secondary-background);color:var(--variable-name-color)}.kint-rich table td{background:var(--main-background);white-space:pre}.kint-rich table td>dl{padding:0}.kint-rich table pre{border-top:0;border-right:0}.kint-rich table thead th:first-child{background:none;border:0}.kint-rich table tr:hover>td{box-shadow:0 0 1px 0 var(--border-color-hover) inset}.kint-rich table tr:hover var{color:var(--variable-type-color-hover)}.kint-rich table ul.kint-tabs li.kint-active-tab{height:20px;line-height:17px}.kint-rich pre.kint-source{margin-left:-1px}.kint-rich pre.kint-source[data-kint-filename]:before{display:block;content:attr(data-kint-filename);margin-bottom:var(--spacing);padding-bottom:var(--spacing);border-bottom:1px solid var(--secondary-background)}.kint-rich pre.kint-source>div:before{display:inline-block;content:counter(kint-l);counter-increment:kint-l;border-right:1px solid var(--border-color-hover);padding-right:calc(var(--spacing)*2);margin-right:calc(var(--spacing)*2)}.kint-rich pre.kint-source>div.kint-highlight{background:var(--secondary-background)}.kint-rich .kint-microtime-js .kint-microtime-lap{text-shadow:-1px 0 var(--border-color-hover),0 1px var(--border-color-hover),1px 0 var(--border-color-hover),0 -1px var(--border-color-hover);color:var(--main-background);font-weight:bold}.kint-rich{--main-background: #f8f8f8;--secondary-background: #f8f8f8;--variable-type-color: #06f;--variable-type-color-hover: #f00;--border-color: #d7d7d7;--border-color-hover: #aaa;--alternative-background: #fff;--highlight-color: #cfc;--caret-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 150'><path d='M6 7h18l-9 15zm0 30h18l-9 15zm0 45h18l-9-15zm0 30h18l-9-15zm0 12l18 18m-18 0l18-18' fill='%23555'/><path d='M6 126l18 18m-18 0l18-18' stroke-width='2' stroke='%23555'/></svg>")}.kint-rich .kint-focused{box-shadow:0 0 3px 2px var(--variable-type-color-hover)}.kint-rich dt{font-weight:normal}.kint-rich dt.kint-parent{margin-top:4px}.kint-rich dl dl{margin-top:4px;padding-left:25px;border-left:none}.kint-rich>dl>dt{background:var(--secondary-background)}.kint-rich ul{margin:0;padding-left:0}.kint-rich ul:not(.kint-tabs)>li{border-left:0}.kint-rich ul.kint-tabs{background:var(--secondary-background);border:var(--border);border-width:0 1px 1px 1px;padding:4px 0 0 12px;margin-left:-1px;margin-top:-1px}.kint-rich ul.kint-tabs li,.kint-rich ul.kint-tabs li+li{margin:0 0 0 4px}.kint-rich ul.kint-tabs li{border-bottom-width:0;height:calc(var(--spacing)*6 + 1px)}.kint-rich ul.kint-tabs li:first-child{margin-left:0}.kint-rich ul.kint-tabs li.kint-active-tab{border-top:var(--border);background:var(--alternative-background);font-weight:bold;padding-top:0;border-bottom:1px solid var(--alternative-background) !important;margin-bottom:-1px}.kint-rich ul.kint-tabs li.kint-active-tab:hover{border-bottom:1px solid var(--alternative-background)}.kint-rich ul>li>pre{border:var(--border)}.kint-rich dt:hover+dd>ul{border-color:var(--border-color-hover)}.kint-rich pre{background:var(--alternative-background);margin-top:4px;margin-left:25px}.kint-rich .kint-source{margin-left:-1px}.kint-rich .kint-source .kint-highlight{background:var(--highlight-color)}.kint-rich .kint-parent.kint-show>.kint-search{border-bottom-width:1px}.kint-rich table td{background:var(--alternative-background)}.kint-rich table td>dl{padding:0;margin:0}.kint-rich table td>dl>dt.kint-parent{margin:0}.kint-rich table td:first-child,.kint-rich table td,.kint-rich table th{padding:2px 4px}.kint-rich table dd,.kint-rich table dt{background:var(--alternative-background)}.kint-rich table tr:hover>td{box-shadow:none;background:var(--highlight-color)}
+</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://moreno-futureapple.tech/iPhone-18-pro/">
+
+    <!-- Inter / SF Pro-inspired Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            950: '#030305',
+                            900: '#07070a',
+                            850: '#0b0c10',
+                            800: '#12131a',
+                            700: '#1a1c26',
+                        },
+                        titanium: {
+                            light: '#e2e5eb',
+                            DEFAULT: '#8f929b',
+                            dark: '#2d2e35',
+                            raw: '#62656d'
+                        },
+                        holo: {
+                            cyan: '#00f2fe',
+                            purple: '#a855f7',
+                            blue: '#3b82f6',
+                            emerald: '#10b981'
+                        }
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-12px) rotate(0.8deg)' }
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
+                            '50%': { opacity: '0.75', transform: 'scale(1.06)' }
+                        },
+                        holoBeam: {
+                            '0%': { opacity: '0.3', transform: 'translateY(15px) scale(0.95)' },
+                            '50%': { opacity: '0.8', transform: 'translateY(0px) scale(1.02)' },
+                            '100%': { opacity: '0.3', transform: 'translateY(15px) scale(0.95)' }
+                        },
+                        radarScan: {
+                            '0%': { transform: 'rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg)' }
+                        }
+                    },
+                    animation: {
+                        float: 'float 7s ease-in-out infinite',
+                        pulseGlow: 'pulseGlow 5s ease-in-out infinite',
+                        holoBeam: 'holoBeam 4s ease-in-out infinite',
+                        radar: 'radarScan 10s linear infinite'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Apple-esque Custom Utilities */
+        ::selection {
+            background-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        /* Ambient Glass Background */
+        .glass-nav {
+            background: rgba(7, 7, 10, 0.72);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: rgba(18, 19, 26, 0.65);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .text-gradient-apple {
+            background: linear-gradient(180deg, #FFFFFF 0%, #A1A1AA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-holo {
+            background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-titanium {
+            background: linear-gradient(180deg, #F3F4F6 0%, #9CA3AF 50%, #4B5563 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Realistic 3D Phone Chassis */
+        .phone-perspective {
+            perspective: 1200px;
+        }
+
+        .phone-body {
+            transform-style: preserve-3d;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+        }
+
+        .holo-emitter-grid {
+            background-image: radial-gradient(rgba(0, 242, 254, 0.25) 1px, transparent 1px);
+            background-size: 14px 14px;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030305;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f242d;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b82f6;
+        }
+    </style>
 </head>
-<body>
+<body class="bg-dark-950 text-slate-100 font-sans antialiased selection:bg-blue-600 selection:text-white relative overflow-x-hidden">
 
-<p>Directory access is forbidden.</p>
+    <!-- Ambient Cosmic Lighting (Background Blurs) -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div id="ambient-glow-primary" class="absolute -top-40 left-1/2 -translate-x-1/2 w-[650px] md:w-[900px] h-[500px] bg-blue-600/15 rounded-full blur-[140px] transition-all duration-700 animate-pulseGlow"></div>
+        <div id="ambient-glow-secondary" class="absolute top-[40%] -left-48 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[160px] pointer-events-none"></div>
+        <div class="absolute top-[75%] -right-48 w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[160px] pointer-events-none"></div>
+    </div>
 
+    <!-- Top Master Navigation -->
+    <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300" id="main-header">
+        <div class="glass-nav">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+                
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center gap-2.5 group">
+                    <div class="w-7 h-7 rounded-lg bg-gradient-to-tr from-white/20 via-white/10 to-transparent p-[1px] flex items-center justify-center border border-white/20 group-hover:border-white/50 transition">
+                        <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.07 1.72-.94 2.74 1.01.08 2.03-.49 2.65-1.24z"/>
+                        </svg>
+                    </div>
+                    <span class="text-sm font-semibold tracking-tight text-white group-hover:text-blue-400 transition">Future<span class="font-normal text-slate-400">Apple</span></span>
+                </a>
+
+                <!-- Desktop Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-xs font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-white transition duration-200">Overview</a>
+                    <a href="#features" class="hover:text-white transition duration-200">Features</a>
+                    <a href="#camera" class="hover:text-white transition duration-200">Hyper-Lens</a>
+                    <a href="#specs" class="hover:text-white transition duration-200">Tech Specs</a>
+                    <a href="#colors" class="hover:text-white transition duration-200">Finishes</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openPreOrderModal()" class="relative group overflow-hidden rounded-full p-[1px] focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <span class="absolute inset-0 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 rounded-full transition-all duration-300 group-hover:scale-105"></span>
+                        <span class="relative px-4 py-1.5 bg-dark-950/90 rounded-full flex items-center gap-1.5 text-xs font-semibold text-white tracking-wide transition-all group-hover:bg-opacity-0">
+                            <span>Pre-Order</span>
+                            <svg class="w-3.5 h-3.5 text-blue-400 group-hover:text-white group-hover:translate-x-0.5 transition" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" class="md:hidden p-1.5 text-slate-400 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Sub-Nav / Sticky Product Bar -->
+        <div class="border-b border-white/5 bg-dark-900/60 backdrop-blur-md hidden sm:block">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between text-xs">
+                <div class="flex items-center gap-2">
+                    <span class="font-bold text-white tracking-tight">iPhone 18 Pro</span>
+                    <span class="px-2 py-0.5 rounded-full text-[10px] bg-blue-500/20 text-blue-400 border border-blue-500/30 font-medium">Volumetric Spatial Edition</span>
+                </div>
+                <div class="flex items-center gap-6 text-slate-400">
+                    <span>From $1,199 or $49.95/mo.</span>
+                    <a href="#specs" class="text-blue-400 hover:text-blue-300 transition">Full Specifications →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden glass-card border-t border-b border-white/10 px-6 py-5 space-y-4">
+            <a href="#overview" class="block text-sm text-slate-200 hover:text-white" onclick="closeMobileMenu()">Overview</a>
+            <a href="#features" class="block text-sm text-slate-200 hover:text-white" onclick="closeMobileMenu()">Features</a>
+            <a href="#camera" class="block text-sm text-slate-200 hover:text-white" onclick="closeMobileMenu()">Hyper-Lens Camera</a>
+            <a href="#specs" class="block text-sm text-slate-200 hover:text-white" onclick="closeMobileMenu()">Tech Specs</a>
+            <a href="#colors" class="block text-sm text-slate-200 hover:text-white" onclick="closeMobileMenu()">Finishes</a>
+            <button onclick="closeMobileMenu(); openPreOrderModal();" class="w-full py-2.5 rounded-full bg-blue-600 text-xs font-semibold text-white text-center">
+                Pre-Order Now
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="relative z-10 pt-24 sm:pt-28">
+
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="hero" class="relative min-h-[92vh] flex flex-col items-center justify-between px-4 sm:px-6 lg:px-8 pt-10 pb-16 overflow-hidden">
+            
+            <!-- Headline Container -->
+            <div class="text-center max-w-4xl mx-auto space-y-4 z-20">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300 mb-2 backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
+                    <span>Introducing iPhone 18 Pro & Pro Max</span>
+                </div>
+
+                <h1 class="text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-gradient-apple leading-[1.08]">
+                    iPhone 18 Pro
+                </h1>
+
+                <p class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gradient-holo max-w-2xl mx-auto tracking-tight">
+                    Pro. Beyond.                </p>
+
+                <p class="text-sm sm:text-base lg:text-lg text-slate-400 max-w-2xl mx-auto font-normal leading-relaxed">
+                    A20 Pro chip. 48MP Pro Fusion camera with variable aperture. Super Retina XDR display.                </p>
+
+                <!-- CTA Buttons -->
+                <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+                    <button onclick="openPreOrderModal()" class="px-8 py-3.5 rounded-full bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold text-sm tracking-wide shadow-lg shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 flex items-center gap-2">
+                        <span>Pre-Order Now</span>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        </svg>
+                    </button>
+                    
+                    <a href="#features" class="px-7 py-3.5 rounded-full glass-card hover:bg-white/10 text-slate-300 hover:text-white font-medium text-sm transition-all duration-200 border border-white/10 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                        <span>Explore Innovation</span>
+                    </a>
+                </div>
+
+                <p class="text-xs text-slate-500 pt-2">
+                    Available starting September 2026. From $1,199.
+                </p>
+            </div>
+
+            <!-- ==================== 3D INTERACTIVE PHONE HERO MOCKUP ==================== -->
+            <div class="relative w-full max-w-3xl mx-auto mt-12 mb-6 flex items-center justify-center phone-perspective z-10" id="hero-phone-container">
+                
+                <!-- Holographic Light Beam Emitter -->
+                <div class="absolute -top-24 w-80 h-96 bg-gradient-to-b from-cyan-400/20 via-blue-500/10 to-transparent blur-2xl rounded-full pointer-events-none animate-holoBeam"></div>
+                
+                <!-- Floating Hologram Spatial UI elements -->
+                <div class="absolute -top-12 -left-4 sm:left-4 z-30 transform -rotate-6 transition-all duration-500 hover:rotate-0">
+                    <div class="glass-card px-4 py-2.5 rounded-2xl shadow-2xl border border-cyan-400/30 flex items-center gap-3 bg-dark-900/80 backdrop-blur-xl">
+                        <div class="w-8 h-8 rounded-xl bg-cyan-500/20 flex items-center justify-center text-cyan-400">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="text-[10px] uppercase font-bold tracking-wider text-cyan-400">A20 Pro Silicon</div>
+                            <div class="text-xs font-semibold text-white">Dual 16-Core Neural</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="absolute top-1/3 -right-2 sm:right-6 z-30 transform rotate-3 transition-all duration-500 hover:rotate-0">
+                    <div class="glass-card px-4 py-2.5 rounded-2xl shadow-2xl border border-purple-400/30 flex items-center gap-3 bg-dark-900/80 backdrop-blur-xl">
+                        <div class="w-8 h-8 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="text-[10px] uppercase font-bold tracking-wider text-purple-400">Pro Fusion</div>
+                            <div class="text-xs font-semibold text-white">Variable Aperture ƒ/1.48</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Smartphone Back Image -->
+                <div id="phone-chassis" class="phone-body relative w-[290px] sm:w-[330px] md:w-[360px] flex items-center justify-center transition-all duration-500">
+                    <img id="phone-back-img"
+                        src="http://localhost:8080/images/burgundy.png"
+                        alt="iPhone 18 Pro Back"
+                        class="w-full h-auto object-contain rounded-[48px] drop-shadow-[0_25px_50px_rgba(190,24,93,0.45)] transition-all duration-500">
+                </div>
+            </div>
+
+            <!-- Color Palette Switcher (Interactive) -->
+            <div id="colors" class="z-20 w-full max-w-xl mx-auto mt-4 text-center">
+                <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">Available in 4 Grade-6 Titanium Finishes</p>
+                <div class="flex items-center justify-center gap-4">
+                                            <button type="button"
+                                onclick="setPhoneFinish('burgundy', 'Burgundy', '\x234a1525', 'rgba\x28190,\x2024,\x2093,\x200.45\x29')"
+                                class="finish-btn group relative flex flex-col items-center focus:outline-none cursor-pointer active"
+                                data-finish-id="burgundy"
+                                title="Burgundy">
+                            <span class="w-8 h-8 rounded-full p-0.5 transition-all duration-300 border-2 border-white scale-110 shadow-lg">
+                                <span class="w-full h-full rounded-full block" style="background-color: #4a1525;"></span>
+                            </span>
+                            <span class="text-[10px] mt-1.5 text-slate-400 group-hover:text-slate-200 transition font-medium">Burgundy</span>
+                        </button>
+                                            <button type="button"
+                                onclick="setPhoneFinish('glacier', 'Glacier', '\x239ab4c8', 'rgba\x28125,\x20211,\x20252,\x200.45\x29')"
+                                class="finish-btn group relative flex flex-col items-center focus:outline-none cursor-pointer "
+                                data-finish-id="glacier"
+                                title="Glacier">
+                            <span class="w-8 h-8 rounded-full p-0.5 transition-all duration-300 border-2 border-white/20 hover:border-white/60">
+                                <span class="w-full h-full rounded-full block" style="background-color: #9ab4c8;"></span>
+                            </span>
+                            <span class="text-[10px] mt-1.5 text-slate-400 group-hover:text-slate-200 transition font-medium">Glacier</span>
+                        </button>
+                                            <button type="button"
+                                onclick="setPhoneFinish('silver', 'Silver', '\x23d9dde8', 'rgba\x28224,\x20231,\x20255,\x200.6\x29')"
+                                class="finish-btn group relative flex flex-col items-center focus:outline-none cursor-pointer "
+                                data-finish-id="silver"
+                                title="Silver">
+                            <span class="w-8 h-8 rounded-full p-0.5 transition-all duration-300 border-2 border-white/20 hover:border-white/60">
+                                <span class="w-full h-full rounded-full block" style="background-color: #d9dde8;"></span>
+                            </span>
+                            <span class="text-[10px] mt-1.5 text-slate-400 group-hover:text-slate-200 transition font-medium">Silver</span>
+                        </button>
+                                            <button type="button"
+                                onclick="setPhoneFinish('black', 'Black', '\x23111317', 'rgba\x28100,\x20116,\x20139,\x200.45\x29')"
+                                class="finish-btn group relative flex flex-col items-center focus:outline-none cursor-pointer "
+                                data-finish-id="black"
+                                title="Black">
+                            <span class="w-8 h-8 rounded-full p-0.5 transition-all duration-300 border-2 border-white/20 hover:border-white/60">
+                                <span class="w-full h-full rounded-full block" style="background-color: #111317;"></span>
+                            </span>
+                            <span class="text-[10px] mt-1.5 text-slate-400 group-hover:text-slate-200 transition font-medium">Black</span>
+                        </button>
+                                    </div>
+                <p id="finish-desc" class="text-xs text-slate-400 mt-3 font-normal transition-all duration-300">
+                    All-new deep burgundy finish engineered for a bold, refined Pro look.                </p>
+            </div>
+
+        </section>
+
+        <!-- ==================== OVERVIEW / PHILOSOPHY ==================== -->
+        <section id="overview" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5 relative">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-blue-400">Pure Forward Engineering</h2>
+                <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+                    Beyond Silicon. Beyond Glass.
+                </h3>
+                <p class="text-base sm:text-lg text-slate-400 leading-relaxed">
+                    iPhone 18 Pro merges the A20 Pro chip with a next-generation vapor chamber and 48MP Pro Fusion camera system. Built for iOS 27 and Apple Intelligence.
+                </p>
+            </div>
+
+            <!-- 3 Key Metric Pillars -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-card rounded-3xl p-8 border border-white/10 hover:border-blue-500/40 transition duration-300 relative overflow-hidden group">
+                    <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl group-hover:bg-blue-500/20 transition"></div>
+                    <div class="text-4xl sm:text-5xl font-extrabold text-gradient-apple mb-2">1.4nm</div>
+                    <div class="text-sm font-bold text-white mb-1">Photonic Architecture</div>
+                    <p class="text-xs text-slate-400 leading-relaxed">A20 Pro integrates a 6-core CPU, 7-core GPU with Neural Accelerators, and a next-generation vapor chamber for sustained Pro performance.</p>
+                </div>
+
+                <div class="glass-card rounded-3xl p-8 border border-white/10 hover:border-purple-500/40 transition duration-300 relative overflow-hidden group">
+                    <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-purple-500/10 rounded-full blur-2xl group-hover:bg-purple-500/20 transition"></div>
+                    <div class="text-4xl sm:text-5xl font-extrabold text-gradient-holo mb-2">7 Days</div>
+                    <div class="text-sm font-bold text-white mb-1">Zero-Cord Energy</div>
+                    <p class="text-xs text-slate-400 leading-relaxed">Kinetic ambient collectors harvest microscopic thermal variations and movement, turning reality into electrical charge.</p>
+                </div>
+
+                <div class="glass-card rounded-3xl p-8 border border-white/10 hover:border-cyan-500/40 transition duration-300 relative overflow-hidden group">
+                    <div class="absolute -right-8 -bottom-8 w-32 h-32 bg-cyan-500/10 rounded-full blur-2xl group-hover:bg-cyan-500/20 transition"></div>
+                    <div class="text-4xl sm:text-5xl font-extrabold text-white mb-2">200 MP</div>
+                    <div class="text-sm font-bold text-white mb-1">Planetary Precision</div>
+                    <p class="text-xs text-slate-400 leading-relaxed">Periscope quad-prism array with real-time neural lunar tracking capable of resolving distant cosmic bodies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BENTO GRID FEATURES ==================== -->
+        <section id="features" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5 relative">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-xs font-medium text-blue-400">
+                    Bento Architecture 2026
+                </div>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+                    Four Breakthroughs. One Monolith.
+                </h2>
+                <p class="text-sm sm:text-base text-slate-400">
+                    Engineered from the molecular level up to redefine human-digital interaction.
+                </p>
+            </div>
+
+            <!-- Modern Bento Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+                <!-- 1. A20 Bionic Chip (Col 8) -->
+                <div class="lg:col-span-8 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 hover:border-blue-500/40 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+                    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/15 rounded-full blur-3xl pointer-events-none group-hover:bg-blue-600/25 transition"></div>
+                    
+                    <div class="relative z-10 flex flex-wrap items-center justify-between gap-4 mb-8">
+                        <span class="px-3 py-1 rounded-full bg-blue-500/20 border border-blue-500/30 text-xs font-mono font-semibold text-blue-300">
+                            A20 BIONIC • 1.4nm QUANTUM
+                        </span>
+                        <span class="text-xs font-mono text-slate-400">180T OPs/Sec</span>
+                    </div>
+
+                    <div class="relative z-10 space-y-3 mb-8">
+                        <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+                            6-core CPU. 7-core GPU. Dual 16-core Neural Engine.
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
+                            The world’s first photon-gated compute fabric. Delivers quantum-level simulations and on-device generative world-building with zero thermal throttling.
+                        </p>
+                    </div>
+
+                    <!-- Visual Interactive Microchip Canvas/Graphic -->
+                    <div class="relative z-10 w-full h-44 sm:h-52 rounded-2xl bg-dark-950/80 border border-white/10 p-5 flex items-center justify-between overflow-hidden">
+                        <div class="space-y-2">
+                            <div class="text-3xl sm:text-4xl font-extrabold text-gradient-holo">+340%</div>
+                            <div class="text-xs text-slate-400 font-medium">Neural Compute vs A18 Pro</div>
+                            <div class="text-xs text-blue-400 font-mono">64-Core Sub-Atomic GPU</div>
+                        </div>
+                        <!-- Animated Silicon Core Visualization -->
+                        <div class="relative w-32 h-32 sm:w-36 sm:h-36 flex items-center justify-center">
+                            <div class="absolute inset-0 rounded-2xl border border-blue-500/30 rotate-45 animate-pulse"></div>
+                            <div class="absolute inset-3 rounded-xl border border-purple-500/40 -rotate-12"></div>
+                            <div class="w-16 h-16 rounded-lg bg-gradient-to-tr from-blue-600 to-indigo-800 p-0.5 flex flex-col items-center justify-center text-white font-mono shadow-lg shadow-blue-500/50">
+                                <span class="text-[10px] font-bold">A20</span>
+                                <span class="text-[8px] text-blue-200">PRO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Holo-Display 3D (Col 4) -->
+                <div class="lg:col-span-4 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 hover:border-cyan-500/40 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+                    <div class="absolute top-0 right-0 w-80 h-80 bg-cyan-600/15 rounded-full blur-3xl pointer-events-none group-hover:bg-cyan-600/25 transition"></div>
+
+                    <div class="relative z-10 flex items-center justify-between mb-8">
+                        <span class="px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-500/30 text-xs font-mono font-semibold text-cyan-300">
+                            HOLO-DISPLAY
+                        </span>
+                        <span class="text-xs font-mono text-cyan-400">240Hz ProMotion</span>
+                    </div>
+
+                    <div class="relative z-10 space-y-3 mb-6">
+                        <h3 class="text-2xl font-extrabold text-white tracking-tight">
+                            Interact with 3D projections directly from your screen.
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Spatial microlenses emit volumetric beams into thin air. Pinch, rotate, and sculpt 3D models floating above your phone.
+                        </p>
+                    </div>
+
+                    <!-- Holographic Visual -->
+                    <div class="relative z-10 w-full h-36 rounded-2xl bg-dark-950/80 border border-white/10 flex items-center justify-center overflow-hidden">
+                        <div class="relative flex items-center justify-center">
+                            <div class="w-16 h-16 rounded-full bg-cyan-500/20 animate-ping absolute"></div>
+                            <div class="w-20 h-20 border border-cyan-400/50 rounded-full animate-spin" style="animation-duration: 8s;"></div>
+                            <svg class="w-8 h-8 text-cyan-300 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. NeverCharge Battery (Col 4) -->
+                <div class="lg:col-span-4 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 hover:border-emerald-500/40 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+                    <div class="absolute bottom-0 left-0 w-80 h-80 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none group-hover:bg-emerald-600/25 transition"></div>
+
+                    <div class="relative z-10 flex items-center justify-between mb-8">
+                        <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-xs font-mono font-semibold text-emerald-300">
+                            NEVERCHARGE™
+                        </span>
+                        <span class="text-xs font-mono text-emerald-400">0 Cables</span>
+                    </div>
+
+                    <div class="relative z-10 space-y-3 mb-6">
+                        <h3 class="text-2xl font-extrabold text-white tracking-tight">
+                            Powered by ambient kinetic energy.
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Up to 1 week of battery life. Nanogenerators turn movement and air vibration into constant electrical reserve. Forget charging blocks forever.
+                        </p>
+                    </div>
+
+                    <div class="relative z-10 w-full h-36 rounded-2xl bg-dark-950/80 border border-white/10 p-4 flex items-center justify-around">
+                        <div class="text-center">
+                            <span class="text-3xl font-extrabold text-emerald-400">7 Days</span>
+                            <p class="text-[10px] text-slate-400 uppercase tracking-wider">Unplugged Power</p>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400">
+                            <svg class="w-6 h-6 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Hyper-Lens Camera (Col 8) -->
+                <div id="camera" class="lg:col-span-8 glass-card rounded-3xl p-8 sm:p-10 border border-white/10 hover:border-purple-500/40 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+                    <div class="absolute top-0 right-0 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none group-hover:bg-purple-600/25 transition"></div>
+
+                    <div class="relative z-10 flex flex-wrap items-center justify-between gap-4 mb-8">
+                        <span class="px-3 py-1 rounded-full bg-purple-500/20 border border-purple-500/30 text-xs font-mono font-semibold text-purple-300">
+                            HYPER-LENS OPTICS
+                        </span>
+                        <span class="text-xs font-mono text-purple-400">200 Megapixels • f/0.95</span>
+                    </div>
+
+                    <div class="relative z-10 space-y-3 mb-8">
+                        <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+                            48MP Pro Fusion with variable aperture.
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
+                            48MP Fusion Main with variable aperture (ƒ/1.48 to ƒ/4.0), 48MP Ultra Wide, and 48MP Telephoto. Capture Dolby Vision up to 4K at 120 fps and Center Stage dual capture.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Camera Zoom Simulator -->
+                    <div class="relative z-10 w-full rounded-2xl bg-dark-950/80 border border-white/10 p-5 space-y-4">
+                        <div class="flex items-center justify-between text-xs">
+                            <span class="text-slate-400">Main Camera Variable Aperture:</span>
+                            <span id="zoom-indicator" class="font-mono text-purple-400 font-bold text-sm">ƒ/1.48 Wide Open</span>
+                        </div>
+
+                        <!-- Zoom Selector Buttons -->
+                        <div class="grid grid-cols-4 gap-2">
+                            <button type="button" onclick="setZoomPreview(1)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="1">ƒ/4.0</button>
+                            <button type="button" onclick="setZoomPreview(5)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="5">ƒ/2.8</button>
+                            <button type="button" onclick="setZoomPreview(25)" class="zoom-btn py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-slate-300 transition" data-zoom="25">ƒ/1.8</button>
+                            <button type="button" onclick="setZoomPreview(100)" class="zoom-btn py-2 rounded-xl bg-purple-600/40 border border-purple-400 text-xs font-mono text-white transition active" data-zoom="100">ƒ/1.48</button>
+                        </div>
+
+                        <!-- Visual simulation frame -->
+                        <div class="relative h-28 rounded-xl bg-gradient-to-r from-slate-900 via-indigo-950 to-purple-950 overflow-hidden flex items-center justify-center border border-white/10">
+                            <div id="zoom-visual" class="text-center transition-all duration-500 transform scale-100">
+                                <div class="w-12 h-12 rounded-full bg-slate-200/90 shadow-[0_0_30px_rgba(255,255,255,0.7)] mx-auto flex items-center justify-center text-dark-950 font-bold text-xs">
+                                    MOON
+                                </div>
+                                <span class="text-[10px] text-purple-300 font-mono mt-1 block">Focal Length: 1,200mm eq. • f/2.4</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==================== TECH SPECS SUMMARY TABLE ==================== -->
+        <section id="specs" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-slate-400">Specifications Matrix</h2>
+                <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+                    Compare iPhone 18 Models.
+                </h3>
+                <p class="text-sm sm:text-base text-slate-400">
+                    Precision comparison between standard next-gen and Pro flagship devices.
+                </p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse glass-card rounded-3xl overflow-hidden border border-white/10">
+                    <thead>
+                        <tr class="border-b border-white/10 bg-white/5">
+                            <th class="py-5 px-6 text-xs uppercase tracking-wider text-slate-400 font-semibold w-1/4">Specification</th>
+                            <th class="py-5 px-6 text-xs uppercase tracking-wider text-slate-300 font-bold w-1/4">iPhone 18</th>
+                            <th class="py-5 px-6 text-xs uppercase tracking-wider text-blue-400 font-extrabold w-1/4 bg-blue-500/10 border-x border-blue-500/20">iPhone 18 Pro ★</th>
+                            <th class="py-5 px-6 text-xs uppercase tracking-wider text-purple-400 font-extrabold w-1/4">iPhone 18 Pro Max</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5 text-xs sm:text-sm">
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Display Size &amp; Tech</td>
+                                <td class="py-4 px-6 text-slate-400">6.3&quot; Super Retina XDR OLED (120Hz)</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">6.3&quot; Super Retina XDR OLED (2622×1206, 460 ppi, 120Hz)</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">6.9&quot; Super Retina XDR OLED (2868×1320, 460 ppi, 120Hz)</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Chip &amp; Neural Engine</td>
+                                <td class="py-4 px-6 text-slate-400">A20 chip</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">A20 Pro (6-core CPU, 7-core GPU, Dual 16-core Neural Engine)</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">A20 Pro (6-core CPU, 7-core GPU, Dual 16-core Neural Engine)</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Camera System</td>
+                                <td class="py-4 px-6 text-slate-400">Dual 48MP Fusion Camera System</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">48MP Pro Fusion (Variable Aperture Main, Ultra Wide, Telephoto)</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">48MP Pro Fusion (Variable Aperture Main, Ultra Wide, Telephoto)</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Thermal &amp; Design</td>
+                                <td class="py-4 px-6 text-slate-400">Aerospace Aluminum</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">Next-Gen Vapor Chamber + Pro Finishes</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">Next-Gen Vapor Chamber + Pro Finishes</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Battery &amp; Charging</td>
+                                <td class="py-4 px-6 text-slate-400">USB-C, MagSafe &amp; Qi2 Wireless</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">Extended Pro Battery, USB-C, MagSafe &amp; Qi2</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">Longest iPhone Battery Life, USB-C, MagSafe &amp; Qi2</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Software &amp; AI</td>
+                                <td class="py-4 px-6 text-slate-400">iOS 27 with Apple Intelligence</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">iOS 27 with Apple Intelligence &amp; Conversational Siri</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">iOS 27 with Apple Intelligence &amp; Conversational Siri</td>
+                            </tr>
+                                                    <tr class="hover:bg-white/[0.02] transition">
+                                <td class="py-4 px-6 font-semibold text-slate-300">Storage Capacities</td>
+                                <td class="py-4 px-6 text-slate-400">128GB / 256GB / 512GB</td>
+                                <td class="py-4 px-6 font-medium text-white bg-blue-500/5 border-x border-blue-500/20">256GB / 512GB / 1TB / 2TB</td>
+                                <td class="py-4 px-6 font-medium text-purple-200">256GB / 512GB / 1TB / 2TB</td>
+                            </tr>
+                                            </tbody>
+                </table>
+            </div>
+
+            <!-- Pricing / Model Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12 max-w-4xl mx-auto">
+                                    <div class="glass-card rounded-3xl p-8 border border-blue-500/50 shadow-2xl shadow-blue-500/10 relative flex flex-col justify-between">
+                                                    <div class="absolute -top-3 right-8 px-3 py-1 rounded-full bg-blue-600 text-[10px] font-bold text-white uppercase tracking-wider">
+                                Recommended
+                            </div>
+                                                
+                        <div>
+                            <div class="text-xs font-mono text-slate-400 mb-1">6.3-inch Super Retina XDR</div>
+                            <h4 class="text-2xl font-bold text-white mb-2">iPhone 18 Pro</h4>
+                            <div class="flex items-baseline gap-2 mb-6">
+                                <span class="text-4xl font-extrabold text-white">$1,199</span>
+                                <span class="text-xs text-slate-400">or $49.95/mo</span>
+                            </div>
+
+                            <ul class="space-y-3 mb-8 text-xs text-slate-300">
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>A20 Pro Chip</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>48MP Pro Fusion Camera</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>Variable Aperture Main</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>256GB – 2TB Storage</span>
+                                    </li>
+                                                            </ul>
+                        </div>
+
+                        <button type="button" onclick="openPreOrderModal('iPhone\x2018\x20Pro', '\x241,199')" class="w-full py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold tracking-wide transition duration-200">
+                            Configure & Pre-Order
+                        </button>
+                    </div>
+                                    <div class="glass-card rounded-3xl p-8 border border-white/10 relative flex flex-col justify-between">
+                                                
+                        <div>
+                            <div class="text-xs font-mono text-slate-400 mb-1">6.9-inch Super Retina XDR</div>
+                            <h4 class="text-2xl font-bold text-white mb-2">iPhone 18 Pro Max</h4>
+                            <div class="flex items-baseline gap-2 mb-6">
+                                <span class="text-4xl font-extrabold text-white">$1,299</span>
+                                <span class="text-xs text-slate-400">or $54.12/mo</span>
+                            </div>
+
+                            <ul class="space-y-3 mb-8 text-xs text-slate-300">
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>A20 Pro Chip</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>48MP Pro Fusion Camera</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>Longest iPhone Battery</span>
+                                    </li>
+                                                                    <li class="flex items-center gap-2.5">
+                                        <svg class="w-4 h-4 text-blue-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                        </svg>
+                                        <span>256GB – 2TB Storage</span>
+                                    </li>
+                                                            </ul>
+                        </div>
+
+                        <button type="button" onclick="openPreOrderModal('iPhone\x2018\x20Pro\x20Max', '\x241,299')" class="w-full py-3.5 rounded-full glass-card hover:bg-white/10 text-white text-xs font-semibold tracking-wide transition duration-200">
+                            Configure & Pre-Order
+                        </button>
+                    </div>
+                            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== PRE-ORDER MODAL / INTERACTIVE SHEET ==================== -->
+    <div id="preorder-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-xl">
+        <div class="glass-card w-full max-w-lg rounded-3xl p-6 sm:p-8 border border-white/20 shadow-2xl relative text-left animate-in fade-in zoom-in-95 duration-200">
+            
+            <!-- Close Button -->
+            <button type="button" onclick="closePreOrderModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white p-2 rounded-full hover:bg-white/10 transition">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <!-- Modal Header -->
+            <div class="mb-6">
+                <span class="text-xs font-bold text-blue-400 uppercase tracking-widest">FutureApple Reservation</span>
+                <h3 class="text-2xl font-extrabold text-white mt-1" id="modal-model-title">Pre-Order iPhone 18 Pro</h3>
+                <p class="text-xs text-slate-400 mt-1">Select your personalized configuration. Ships Fall 2026.</p>
+            </div>
+
+            <!-- Configuration Options -->
+            <form id="preorder-form" onsubmit="handlePreOrderSubmit(event)" class="space-y-5">
+                
+                <!-- Capacity Selector -->
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-2">Storage Capacity</label>
+                    <div class="grid grid-cols-3 gap-2.5">
+                        <label class="relative flex flex-col p-3 rounded-2xl border border-blue-500/60 bg-blue-500/10 cursor-pointer text-center">
+                            <input type="radio" name="storage" value="512GB" checked class="sr-only">
+                            <span class="text-sm font-bold text-white">512 GB</span>
+                            <span class="text-[10px] text-slate-400">Included</span>
+                        </label>
+                        <label class="relative flex flex-col p-3 rounded-2xl border border-white/10 hover:border-white/30 cursor-pointer text-center">
+                            <input type="radio" name="storage" value="1TB" class="sr-only">
+                            <span class="text-sm font-bold text-white">1 TB</span>
+                            <span class="text-[10px] text-slate-400">+$200</span>
+                        </label>
+                        <label class="relative flex flex-col p-3 rounded-2xl border border-white/10 hover:border-white/30 cursor-pointer text-center">
+                            <input type="radio" name="storage" value="2TB" class="sr-only">
+                            <span class="text-sm font-bold text-white">2 TB</span>
+                            <span class="text-[10px] text-slate-400">+$400</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Color Selection Radio -->
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-2">Finish</label>
+                    <select id="modal-finish-select" class="w-full px-4 py-2.5 rounded-xl bg-dark-900 border border-white/10 text-white text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                                                    <option value="Burgundy">Burgundy</option>
+                                                    <option value="Glacier">Glacier</option>
+                                                    <option value="Silver">Silver</option>
+                                                    <option value="Black">Black</option>
+                                            </select>
+                </div>
+
+                <!-- Customer Email -->
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-2">Apple ID / Priority Email</label>
+                    <input type="email" required placeholder="moreno@futureapple.tech" class="w-full px-4 py-2.5 rounded-xl bg-dark-900 border border-white/10 text-white text-xs placeholder-slate-500 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                </div>
+
+                <!-- Reservation Total -->
+                <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+                    <span class="text-slate-400">Estimated Total:</span>
+                    <span class="text-lg font-extrabold text-white" id="modal-price-display">$1,199</span>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="w-full py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs tracking-wider uppercase transition shadow-lg shadow-blue-500/25">
+                    Confirm Priority Reservation
+                </button>
+            </form>
+
+            <div id="preorder-success" class="hidden text-center py-8 space-y-3">
+                <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto">
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-white">Reservation Confirmed!</h4>
+                <p class="text-xs text-slate-400 max-w-xs mx-auto">Your priority allocation for iPhone 18 Pro has been secured. Check your email for keynote streaming credentials.</p>
+                <button type="button" onclick="closePreOrderModal()" class="px-6 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium transition">
+                    Done
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="border-t border-white/10 bg-dark-950/90 text-slate-400 text-xs py-14 px-4 sm:px-6 lg:px-8 relative z-20">
+        <div class="max-w-7xl mx-auto space-y-8">
+            
+            <!-- Legal Notes / Disclaimer -->
+            <div class="space-y-2 text-[11px] text-slate-500 border-b border-white/5 pb-8 leading-relaxed">
+                <p>1. Display has rounded corners. Measured as a standard rectangular shape, the screen is 6.27 inches (iPhone 18 Pro) or 6.86 inches (iPhone 18 Pro Max) diagonally.</p>
+                <p>2. Battery life depends on network configuration, usage, and many other factors. Fast-charging, USB-C, MagSafe, and Qi2 wireless charging supported.</p>
+                <p>3. iPhone 18 Pro, iPhone 18 Pro Max, A20 Pro, and Apple Intelligence specifications are aligned with Apple's official lineup for demonstration in FutureApple by Moreno.</p>
+            </div>
+
+            <!-- Navigation and Credits -->
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                
+                <div class="flex items-center gap-3">
+                    <span class="font-bold text-slate-200">FutureApple</span>
+                    <span>•</span>
+                    <span>Creator / Developer: <strong class="text-slate-200">Moreno</strong></span>
+                </div>
+
+                <!-- Active URL Path Reference as required in agent.md -->
+                <div class="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] font-mono text-slate-400 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span>Active URL: <strong class="text-slate-200">moreno-futureapple.tech/iPhone-18-pro/</strong></span>
+                </div>
+
+                <div>
+                    <p>Copyright © 2026 Moreno — FutureApple Tech.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ==================== VANILLA JAVASCRIPT INTERACTIONS ==================== -->
+    <script>
+        const baseUrl = "http://localhost:8080/images/";
+        const finishesData = {"burgundy":"burgundy.png","glacier":"glacier.png","silver":"white.png","black":"black.png"};
+
+        // Interactive Finish Switcher
+        function setPhoneFinish(id, name, hex, glow) {
+            const chassis = document.getElementById('phone-chassis');
+            const ambientGlow = document.getElementById('ambient-glow-primary');
+            const descEl = document.getElementById('finish-desc');
+            const modalSelect = document.getElementById('modal-finish-select');
+            const imgEl = document.getElementById('phone-back-img');
+
+            // Ganti gambar dari public/images sesuai id warna
+            if (imgEl && finishesData[id]) {
+                imgEl.src = baseUrl + finishesData[id];
+                imgEl.alt = `iPhone 18 Pro - ${name}`;
+            }
+
+            // Update Active Buttons
+            document.querySelectorAll('.finish-btn').forEach(btn => {
+                const ring = btn.querySelector('span');
+                if (btn.getAttribute('data-finish-id') === id) {
+                    ring.classList.add('border-white', 'scale-110', 'shadow-lg');
+                    ring.classList.remove('border-white/20');
+                } else {
+                    ring.classList.remove('border-white', 'scale-110', 'shadow-lg');
+                    ring.classList.add('border-white/20');
+                }
+            });
+
+            // Color specific styling
+           // Color specific styling
+            if (id === 'burgundy') {
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(190, 24, 93, 0.45))';
+                ambientGlow.style.backgroundColor = 'rgba(190, 24, 93, 0.25)';
+                descEl.textContent = 'All-new deep burgundy finish engineered for a bold, refined Pro look.';
+            } else if (id === 'glacier') {
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(125, 211, 252, 0.4))';
+                ambientGlow.style.backgroundColor = 'rgba(125, 211, 252, 0.22)';
+                descEl.textContent = 'Cool, luminous glacier finish with a subtle metallic sheen.';
+            } else if (id === 'silver') {
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(224, 231, 255, 0.45))';
+                ambientGlow.style.backgroundColor = 'rgba(224, 231, 255, 0.25)';
+                descEl.textContent = 'Classic precision-crafted silver with a clean, timeless luster.';
+            } else if (id === 'black') {
+                imgEl.style.filter = 'drop-shadow(0 25px 50px rgba(100, 116, 139, 0.35))';
+                ambientGlow.style.backgroundColor = 'rgba(100, 116, 139, 0.2)';
+                descEl.textContent = 'Deep, understated black finish built for durability and elegance.';
+            }
+
+            if (modalSelect) {
+                modalSelect.value = name;
+            }
+        }
+
+        // 3D Parallax Tilt on Mouse Move for Hero Device
+        const container = document.getElementById('hero-phone-container');
+        const phone = document.getElementById('phone-chassis');
+
+        if (container && phone && window.matchMedia('(hover: hover)').matches) {
+            container.addEventListener('mousemove', (e) => {
+                const rect = container.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+
+                const rotateX = (-y / rect.height) * 20;
+                const rotateY = (x / rect.width) * 20;
+
+                phone.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+
+            container.addEventListener('mouseleave', () => {
+                phone.style.transform = 'rotateX(0deg) rotateY(0deg)';
+            });
+        }
+
+        // Camera Zoom Simulator
+        function setZoomPreview(level) {
+            const visual = document.getElementById('zoom-visual');
+            const indicator = document.getElementById('zoom-indicator');
+            const buttons = document.querySelectorAll('.zoom-btn');
+
+            buttons.forEach(btn => {
+                if (parseInt(btn.getAttribute('data-zoom')) === level) {
+                    btn.classList.add('bg-purple-600/40', 'border-purple-400', 'text-white');
+                    btn.classList.remove('bg-white/5', 'text-slate-300');
+                } else {
+                    btn.classList.remove('bg-purple-600/40', 'border-purple-400', 'text-white');
+                    btn.classList.add('bg-white/5', 'text-slate-300');
+                }
+            });
+
+            if (level === 1) {
+                indicator.textContent = 'ƒ/4.0 Deep Focus (24mm)';
+                visual.style.transform = 'scale(0.65)';
+            } else if (level === 5) {
+                indicator.textContent = 'ƒ/2.8 Balanced (24mm)';
+                visual.style.transform = 'scale(0.9)';
+            } else if (level === 25) {
+                indicator.textContent = 'ƒ/1.8 Low Light (24mm)';
+                visual.style.transform = 'scale(1.25)';
+            } else if (level === 100) {
+                indicator.textContent = 'ƒ/1.48 Wide Open (24mm)';
+                visual.style.transform = 'scale(1.6)';
+            }
+        }
+
+        // Pre-Order Modal Logic
+        function openPreOrderModal(model = 'iPhone 18 Pro', price = '$1,199') {
+            const modal = document.getElementById('preorder-modal');
+            const titleEl = document.getElementById('modal-model-title');
+            const priceEl = document.getElementById('modal-price-display');
+            const form = document.getElementById('preorder-form');
+            const success = document.getElementById('preorder-success');
+
+            if (titleEl) titleEl.textContent = `Pre-Order ${model}`;
+            if (priceEl) priceEl.textContent = price;
+            
+            form.classList.remove('hidden');
+            success.classList.add('hidden');
+            modal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closePreOrderModal() {
+            const modal = document.getElementById('preorder-modal');
+            modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function handlePreOrderSubmit(e) {
+            e.preventDefault();
+            const form = document.getElementById('preorder-form');
+            const success = document.getElementById('preorder-success');
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+        }
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        function closeMobileMenu() {
+            if (mobileMenu) mobileMenu.classList.add('hidden');
+        }
+
+        // Storage radio button interactive selection
+        document.querySelectorAll('input[name="storage"]').forEach(radio => {
+            radio.parentElement.addEventListener('click', () => {
+                document.querySelectorAll('input[name="storage"]').forEach(r => {
+                    r.parentElement.classList.remove('border-blue-500/60', 'bg-blue-500/10');
+                    r.parentElement.classList.add('border-white/10');
+                });
+                radio.parentElement.classList.add('border-blue-500/60', 'bg-blue-500/10');
+                radio.parentElement.classList.remove('border-white/10');
+            });
+        });
+    </script>
 </body>
 </html>
+<!-- DEBUG-VIEW ENDED 1 APPPATH\Views\iphone_18_pro.php -->
